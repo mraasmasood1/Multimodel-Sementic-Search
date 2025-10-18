@@ -1,0 +1,601 @@
+product_id,name,description,category,price,image_path
+1,Dynamo sneakers,"Premium sneakers by Dynamo, suitable for running.",misc,247.93,C:\Projects\MultiModelSearch\src\..\data\images\0001.jpg
+2,green leather handbag,green handbag with stretch fit for everyday use.,bags,371.49,C:\Projects\MultiModelSearch\src\..\data\images\0002.jpg
+3,Boreal dress,"Premium dress by Boreal, suitable for running.",dresses,315.81,C:\Projects\MultiModelSearch\src\..\data\images\0003.jpg
+4,Astra leather jacket,"Premium leather jacket by Astra, suitable for office wear.",outerwear,345.5,C:\Projects\MultiModelSearch\src\..\data\images\0004.jpg
+5,Dynamo handbag,"Premium handbag by Dynamo, suitable for casual wear.",bags,296.28,C:\Projects\MultiModelSearch\src\..\data\images\0005.jpg
+6,Dynamo jeans,"Premium jeans by Dynamo, suitable for office wear.",bottoms,176.65,C:\Projects\MultiModelSearch\src\..\data\images\0006.jpg
+7,Astra leather jacket,"Premium leather jacket by Astra, suitable for casual wear.",outerwear,259.28,C:\Projects\MultiModelSearch\src\..\data\images\0007.jpg
+8,white dress - lightweight,Comfortable lightweight dress that is great for casual wear.,dresses,64.72,C:\Projects\MultiModelSearch\src\..\data\images\0008.jpg
+9,Boreal t-shirt,"Premium t-shirt by Boreal, suitable for hiking.",tops,235.69,C:\Projects\MultiModelSearch\src\..\data\images\0009.jpg
+10,green backpack - stylish,Comfortable stylish backpack that is great for casual wear.,misc,108.84,C:\Projects\MultiModelSearch\src\..\data\images\0010.jpg
+11,green backpack - durable,Comfortable durable backpack that is great for office wear.,misc,259.0,C:\Projects\MultiModelSearch\src\..\data\images\0011.jpg
+12,gray handbag - durable,Comfortable durable handbag that is great for casual wear.,bags,365.68,C:\Projects\MultiModelSearch\src\..\data\images\0012.jpg
+13,brown running shoes - lightweight,Comfortable lightweight running shoes that is great for hiking.,shoes,68.17,C:\Projects\MultiModelSearch\src\..\data\images\0013.jpg
+14,green canvas backpack,green backpack with extra pockets for everyday use.,misc,47.43,C:\Projects\MultiModelSearch\src\..\data\images\0014.jpg
+15,brown canvas handbag,brown handbag with cushioning for everyday use.,bags,165.02,C:\Projects\MultiModelSearch\src\..\data\images\0015.jpg
+16,red dress - stylish,Comfortable stylish dress that is great for hiking.,dresses,79.26,C:\Projects\MultiModelSearch\src\..\data\images\0016.jpg
+17,red handbag - lightweight,Comfortable lightweight handbag that is great for running.,bags,259.33,C:\Projects\MultiModelSearch\src\..\data\images\0017.jpg
+18,Boreal backpack,"Premium backpack by Boreal, suitable for running.",misc,308.75,C:\Projects\MultiModelSearch\src\..\data\images\0018.jpg
+19,red denim sneakers,red sneakers with stretch fit for everyday use.,misc,131.53,C:\Projects\MultiModelSearch\src\..\data\images\0019.jpg
+20,white t-shirt - breathable,Comfortable breathable t-shirt that is great for hiking.,tops,116.66,C:\Projects\MultiModelSearch\src\..\data\images\0020.jpg
+21,Dynamo leather jacket,"Premium leather jacket by Dynamo, suitable for office wear.",outerwear,187.21,C:\Projects\MultiModelSearch\src\..\data\images\0021.jpg
+22,black synthetic dress,black dress with extra pockets for everyday use.,dresses,270.54,C:\Projects\MultiModelSearch\src\..\data\images\0022.jpg
+23,green sneakers - stylish,Comfortable stylish sneakers that is great for running.,misc,236.02,C:\Projects\MultiModelSearch\src\..\data\images\0023.jpg
+24,gray jeans - lightweight,Comfortable lightweight jeans that is great for casual wear.,bottoms,157.48,C:\Projects\MultiModelSearch\src\..\data\images\0024.jpg
+25,black leather handbag,black handbag with stretch fit for everyday use.,bags,284.23,C:\Projects\MultiModelSearch\src\..\data\images\0025.jpg
+26,Astra leather jacket,"Premium leather jacket by Astra, suitable for office wear.",outerwear,40.3,C:\Projects\MultiModelSearch\src\..\data\images\0026.jpg
+27,Astra leather jacket,"Premium leather jacket by Astra, suitable for hiking.",outerwear,180.97,C:\Projects\MultiModelSearch\src\..\data\images\0027.jpg
+28,brown synthetic jeans,brown jeans with extra pockets for everyday use.,bottoms,45.64,C:\Projects\MultiModelSearch\src\..\data\images\0028.jpg
+29,red leather handbag,red handbag with extra pockets for everyday use.,bags,74.2,C:\Projects\MultiModelSearch\src\..\data\images\0029.jpg
+30,Dynamo backpack,"Premium backpack by Dynamo, suitable for running.",misc,174.91,C:\Projects\MultiModelSearch\src\..\data\images\0030.jpg
+31,Boreal leather jacket,"Premium leather jacket by Boreal, suitable for office wear.",outerwear,28.83,C:\Projects\MultiModelSearch\src\..\data\images\0031.jpg
+32,Crescent backpack,"Premium backpack by Crescent, suitable for hiking.",misc,220.93,C:\Projects\MultiModelSearch\src\..\data\images\0032.jpg
+33,green leather dress,green dress with stretch fit for everyday use.,dresses,91.13,C:\Projects\MultiModelSearch\src\..\data\images\0033.jpg
+34,black denim leather jacket,black leather jacket with stretch fit for everyday use.,outerwear,352.98,C:\Projects\MultiModelSearch\src\..\data\images\0034.jpg
+35,red denim leather jacket,red leather jacket with cushioning for everyday use.,outerwear,388.51,C:\Projects\MultiModelSearch\src\..\data\images\0035.jpg
+36,blue synthetic backpack,blue backpack with stretch fit for everyday use.,misc,74.15,C:\Projects\MultiModelSearch\src\..\data\images\0036.jpg
+37,Dynamo jeans,"Premium jeans by Dynamo, suitable for casual wear.",bottoms,275.23,C:\Projects\MultiModelSearch\src\..\data\images\0037.jpg
+38,red synthetic running shoes,red running shoes with cushioning for everyday use.,shoes,190.07,C:\Projects\MultiModelSearch\src\..\data\images\0038.jpg
+39,yellow synthetic jeans,yellow jeans with water resistance for everyday use.,bottoms,138.4,C:\Projects\MultiModelSearch\src\..\data\images\0039.jpg
+40,Boreal dress,"Premium dress by Boreal, suitable for running.",dresses,56.56,C:\Projects\MultiModelSearch\src\..\data\images\0040.jpg
+41,gray denim handbag,gray handbag with stretch fit for everyday use.,bags,141.15,C:\Projects\MultiModelSearch\src\..\data\images\0041.jpg
+42,brown leather jacket - lightweight,Comfortable lightweight leather jacket that is great for office wear.,outerwear,374.82,C:\Projects\MultiModelSearch\src\..\data\images\0042.jpg
+43,Crescent jeans,"Premium jeans by Crescent, suitable for running.",bottoms,40.86,C:\Projects\MultiModelSearch\src\..\data\images\0043.jpg
+44,yellow leather jacket - durable,Comfortable durable leather jacket that is great for hiking.,outerwear,257.99,C:\Projects\MultiModelSearch\src\..\data\images\0044.jpg
+45,white jeans - breathable,Comfortable breathable jeans that is great for running.,bottoms,210.49,C:\Projects\MultiModelSearch\src\..\data\images\0045.jpg
+46,green leather jacket - stylish,Comfortable stylish leather jacket that is great for running.,outerwear,115.84,C:\Projects\MultiModelSearch\src\..\data\images\0046.jpg
+47,green canvas sneakers,green sneakers with water resistance for everyday use.,misc,59.37,C:\Projects\MultiModelSearch\src\..\data\images\0047.jpg
+48,Crescent jeans,"Premium jeans by Crescent, suitable for hiking.",bottoms,274.66,C:\Projects\MultiModelSearch\src\..\data\images\0048.jpg
+49,gray backpack - breathable,Comfortable breathable backpack that is great for running.,misc,335.63,C:\Projects\MultiModelSearch\src\..\data\images\0049.jpg
+50,brown leather leather jacket,brown leather jacket with water resistance for everyday use.,outerwear,218.81,C:\Projects\MultiModelSearch\src\..\data\images\0050.jpg
+51,Boreal t-shirt,"Premium t-shirt by Boreal, suitable for running.",tops,15.74,C:\Projects\MultiModelSearch\src\..\data\images\0051.jpg
+52,brown leather jacket - breathable,Comfortable breathable leather jacket that is great for running.,outerwear,150.08,C:\Projects\MultiModelSearch\src\..\data\images\0052.jpg
+53,blue sneakers - durable,Comfortable durable sneakers that is great for running.,misc,210.94,C:\Projects\MultiModelSearch\src\..\data\images\0053.jpg
+54,black canvas t-shirt,black t-shirt with cushioning for everyday use.,tops,51.08,C:\Projects\MultiModelSearch\src\..\data\images\0054.jpg
+55,Crescent running shoes,"Premium running shoes by Crescent, suitable for office wear.",shoes,325.75,C:\Projects\MultiModelSearch\src\..\data\images\0055.jpg
+56,red denim jeans,red jeans with stretch fit for everyday use.,bottoms,127.66,C:\Projects\MultiModelSearch\src\..\data\images\0056.jpg
+57,blue leather jacket - stylish,Comfortable stylish leather jacket that is great for hiking.,outerwear,234.79,C:\Projects\MultiModelSearch\src\..\data\images\0057.jpg
+58,Boreal dress,"Premium dress by Boreal, suitable for hiking.",dresses,161.64,C:\Projects\MultiModelSearch\src\..\data\images\0058.jpg
+59,Astra backpack,"Premium backpack by Astra, suitable for running.",misc,100.22,C:\Projects\MultiModelSearch\src\..\data\images\0059.jpg
+60,Boreal handbag,"Premium handbag by Boreal, suitable for running.",bags,93.6,C:\Projects\MultiModelSearch\src\..\data\images\0060.jpg
+61,Astra backpack,"Premium backpack by Astra, suitable for office wear.",misc,291.85,C:\Projects\MultiModelSearch\src\..\data\images\0061.jpg
+62,blue t-shirt - lightweight,Comfortable lightweight t-shirt that is great for hiking.,tops,167.96,C:\Projects\MultiModelSearch\src\..\data\images\0062.jpg
+63,black backpack - stylish,Comfortable stylish backpack that is great for office wear.,misc,41.76,C:\Projects\MultiModelSearch\src\..\data\images\0063.jpg
+64,Crescent jeans,"Premium jeans by Crescent, suitable for office wear.",bottoms,42.16,C:\Projects\MultiModelSearch\src\..\data\images\0064.jpg
+65,black t-shirt - stylish,Comfortable stylish t-shirt that is great for casual wear.,tops,383.91,C:\Projects\MultiModelSearch\src\..\data\images\0065.jpg
+66,Crescent backpack,"Premium backpack by Crescent, suitable for casual wear.",misc,217.19,C:\Projects\MultiModelSearch\src\..\data\images\0066.jpg
+67,gray leather jacket - durable,Comfortable durable leather jacket that is great for casual wear.,outerwear,64.84,C:\Projects\MultiModelSearch\src\..\data\images\0067.jpg
+68,white leather dress,white dress with water resistance for everyday use.,dresses,268.45,C:\Projects\MultiModelSearch\src\..\data\images\0068.jpg
+69,white t-shirt - lightweight,Comfortable lightweight t-shirt that is great for hiking.,tops,50.13,C:\Projects\MultiModelSearch\src\..\data\images\0069.jpg
+70,Dynamo dress,"Premium dress by Dynamo, suitable for office wear.",dresses,29.17,C:\Projects\MultiModelSearch\src\..\data\images\0070.jpg
+71,gray dress - durable,Comfortable durable dress that is great for hiking.,dresses,194.03,C:\Projects\MultiModelSearch\src\..\data\images\0071.jpg
+72,blue running shoes - stylish,Comfortable stylish running shoes that is great for hiking.,shoes,217.98,C:\Projects\MultiModelSearch\src\..\data\images\0072.jpg
+73,white leather t-shirt,white t-shirt with cushioning for everyday use.,tops,106.02,C:\Projects\MultiModelSearch\src\..\data\images\0073.jpg
+74,brown canvas running shoes,brown running shoes with extra pockets for everyday use.,shoes,271.09,C:\Projects\MultiModelSearch\src\..\data\images\0074.jpg
+75,gray leather handbag,gray handbag with water resistance for everyday use.,bags,373.25,C:\Projects\MultiModelSearch\src\..\data\images\0075.jpg
+76,Astra dress,"Premium dress by Astra, suitable for office wear.",dresses,179.02,C:\Projects\MultiModelSearch\src\..\data\images\0076.jpg
+77,Astra sneakers,"Premium sneakers by Astra, suitable for casual wear.",misc,73.31,C:\Projects\MultiModelSearch\src\..\data\images\0077.jpg
+78,brown denim leather jacket,brown leather jacket with stretch fit for everyday use.,outerwear,53.4,C:\Projects\MultiModelSearch\src\..\data\images\0078.jpg
+79,green sneakers - durable,Comfortable durable sneakers that is great for office wear.,misc,213.0,C:\Projects\MultiModelSearch\src\..\data\images\0079.jpg
+80,Boreal dress,"Premium dress by Boreal, suitable for hiking.",dresses,290.68,C:\Projects\MultiModelSearch\src\..\data\images\0080.jpg
+81,Dynamo jeans,"Premium jeans by Dynamo, suitable for hiking.",bottoms,118.0,C:\Projects\MultiModelSearch\src\..\data\images\0081.jpg
+82,gray t-shirt - stylish,Comfortable stylish t-shirt that is great for hiking.,tops,155.47,C:\Projects\MultiModelSearch\src\..\data\images\0082.jpg
+83,red dress - breathable,Comfortable breathable dress that is great for office wear.,dresses,82.13,C:\Projects\MultiModelSearch\src\..\data\images\0083.jpg
+84,brown leather leather jacket,brown leather jacket with stretch fit for everyday use.,outerwear,394.45,C:\Projects\MultiModelSearch\src\..\data\images\0084.jpg
+85,white running shoes - breathable,Comfortable breathable running shoes that is great for hiking.,shoes,360.86,C:\Projects\MultiModelSearch\src\..\data\images\0085.jpg
+86,Astra running shoes,"Premium running shoes by Astra, suitable for casual wear.",shoes,201.11,C:\Projects\MultiModelSearch\src\..\data\images\0086.jpg
+87,green jeans - lightweight,Comfortable lightweight jeans that is great for hiking.,bottoms,70.39,C:\Projects\MultiModelSearch\src\..\data\images\0087.jpg
+88,Astra leather jacket,"Premium leather jacket by Astra, suitable for office wear.",outerwear,210.3,C:\Projects\MultiModelSearch\src\..\data\images\0088.jpg
+89,black handbag - stylish,Comfortable stylish handbag that is great for casual wear.,bags,189.11,C:\Projects\MultiModelSearch\src\..\data\images\0089.jpg
+90,white canvas handbag,white handbag with extra pockets for everyday use.,bags,341.5,C:\Projects\MultiModelSearch\src\..\data\images\0090.jpg
+91,brown denim sneakers,brown sneakers with water resistance for everyday use.,misc,373.18,C:\Projects\MultiModelSearch\src\..\data\images\0091.jpg
+92,green denim backpack,green backpack with water resistance for everyday use.,misc,273.67,C:\Projects\MultiModelSearch\src\..\data\images\0092.jpg
+93,Crescent jeans,"Premium jeans by Crescent, suitable for running.",bottoms,87.38,C:\Projects\MultiModelSearch\src\..\data\images\0093.jpg
+94,Dynamo running shoes,"Premium running shoes by Dynamo, suitable for hiking.",shoes,364.8,C:\Projects\MultiModelSearch\src\..\data\images\0094.jpg
+95,brown synthetic leather jacket,brown leather jacket with water resistance for everyday use.,outerwear,168.39,C:\Projects\MultiModelSearch\src\..\data\images\0095.jpg
+96,black denim backpack,black backpack with stretch fit for everyday use.,misc,142.13,C:\Projects\MultiModelSearch\src\..\data\images\0096.jpg
+97,Boreal running shoes,"Premium running shoes by Boreal, suitable for casual wear.",shoes,141.67,C:\Projects\MultiModelSearch\src\..\data\images\0097.jpg
+98,red leather handbag,red handbag with stretch fit for everyday use.,bags,197.13,C:\Projects\MultiModelSearch\src\..\data\images\0098.jpg
+99,blue leather running shoes,blue running shoes with extra pockets for everyday use.,shoes,173.94,C:\Projects\MultiModelSearch\src\..\data\images\0099.jpg
+100,Astra handbag,"Premium handbag by Astra, suitable for casual wear.",bags,222.23,C:\Projects\MultiModelSearch\src\..\data\images\0100.jpg
+101,Dynamo running shoes,"Premium running shoes by Dynamo, suitable for casual wear.",shoes,136.67,C:\Projects\MultiModelSearch\src\..\data\images\0101.jpg
+102,brown canvas dress,brown dress with cushioning for everyday use.,dresses,305.47,C:\Projects\MultiModelSearch\src\..\data\images\0102.jpg
+103,white canvas running shoes,white running shoes with extra pockets for everyday use.,shoes,297.71,C:\Projects\MultiModelSearch\src\..\data\images\0103.jpg
+104,red backpack - stylish,Comfortable stylish backpack that is great for hiking.,misc,183.55,C:\Projects\MultiModelSearch\src\..\data\images\0104.jpg
+105,green synthetic sneakers,green sneakers with water resistance for everyday use.,misc,350.47,C:\Projects\MultiModelSearch\src\..\data\images\0105.jpg
+106,yellow handbag - breathable,Comfortable breathable handbag that is great for casual wear.,bags,137.94,C:\Projects\MultiModelSearch\src\..\data\images\0106.jpg
+107,Boreal handbag,"Premium handbag by Boreal, suitable for office wear.",bags,333.1,C:\Projects\MultiModelSearch\src\..\data\images\0107.jpg
+108,green dress - breathable,Comfortable breathable dress that is great for office wear.,dresses,352.16,C:\Projects\MultiModelSearch\src\..\data\images\0108.jpg
+109,white leather jacket - durable,Comfortable durable leather jacket that is great for hiking.,outerwear,321.51,C:\Projects\MultiModelSearch\src\..\data\images\0109.jpg
+110,red leather jeans,red jeans with extra pockets for everyday use.,bottoms,65.97,C:\Projects\MultiModelSearch\src\..\data\images\0110.jpg
+111,Crescent dress,"Premium dress by Crescent, suitable for office wear.",dresses,154.91,C:\Projects\MultiModelSearch\src\..\data\images\0111.jpg
+112,yellow canvas dress,yellow dress with stretch fit for everyday use.,dresses,193.31,C:\Projects\MultiModelSearch\src\..\data\images\0112.jpg
+113,green canvas t-shirt,green t-shirt with water resistance for everyday use.,tops,257.47,C:\Projects\MultiModelSearch\src\..\data\images\0113.jpg
+114,black dress - lightweight,Comfortable lightweight dress that is great for hiking.,dresses,250.43,C:\Projects\MultiModelSearch\src\..\data\images\0114.jpg
+115,red synthetic dress,red dress with stretch fit for everyday use.,dresses,210.27,C:\Projects\MultiModelSearch\src\..\data\images\0115.jpg
+116,Dynamo sneakers,"Premium sneakers by Dynamo, suitable for hiking.",misc,331.34,C:\Projects\MultiModelSearch\src\..\data\images\0116.jpg
+117,white jeans - lightweight,Comfortable lightweight jeans that is great for hiking.,bottoms,23.61,C:\Projects\MultiModelSearch\src\..\data\images\0117.jpg
+118,Astra handbag,"Premium handbag by Astra, suitable for hiking.",bags,127.63,C:\Projects\MultiModelSearch\src\..\data\images\0118.jpg
+119,white synthetic handbag,white handbag with stretch fit for everyday use.,bags,43.95,C:\Projects\MultiModelSearch\src\..\data\images\0119.jpg
+120,yellow canvas leather jacket,yellow leather jacket with cushioning for everyday use.,outerwear,132.49,C:\Projects\MultiModelSearch\src\..\data\images\0120.jpg
+121,white jeans - lightweight,Comfortable lightweight jeans that is great for casual wear.,bottoms,214.67,C:\Projects\MultiModelSearch\src\..\data\images\0121.jpg
+122,gray backpack - lightweight,Comfortable lightweight backpack that is great for casual wear.,misc,244.96,C:\Projects\MultiModelSearch\src\..\data\images\0122.jpg
+123,black handbag - breathable,Comfortable breathable handbag that is great for office wear.,bags,374.2,C:\Projects\MultiModelSearch\src\..\data\images\0123.jpg
+124,white synthetic handbag,white handbag with cushioning for everyday use.,bags,148.11,C:\Projects\MultiModelSearch\src\..\data\images\0124.jpg
+125,white synthetic running shoes,white running shoes with cushioning for everyday use.,shoes,174.66,C:\Projects\MultiModelSearch\src\..\data\images\0125.jpg
+126,yellow handbag - durable,Comfortable durable handbag that is great for running.,bags,326.21,C:\Projects\MultiModelSearch\src\..\data\images\0126.jpg
+127,yellow running shoes - durable,Comfortable durable running shoes that is great for office wear.,shoes,123.55,C:\Projects\MultiModelSearch\src\..\data\images\0127.jpg
+128,white handbag - lightweight,Comfortable lightweight handbag that is great for running.,bags,163.45,C:\Projects\MultiModelSearch\src\..\data\images\0128.jpg
+129,green leather jacket - durable,Comfortable durable leather jacket that is great for running.,outerwear,143.23,C:\Projects\MultiModelSearch\src\..\data\images\0129.jpg
+130,black handbag - stylish,Comfortable stylish handbag that is great for casual wear.,bags,328.43,C:\Projects\MultiModelSearch\src\..\data\images\0130.jpg
+131,gray synthetic t-shirt,gray t-shirt with cushioning for everyday use.,tops,266.68,C:\Projects\MultiModelSearch\src\..\data\images\0131.jpg
+132,yellow denim handbag,yellow handbag with stretch fit for everyday use.,bags,116.68,C:\Projects\MultiModelSearch\src\..\data\images\0132.jpg
+133,black canvas dress,black dress with stretch fit for everyday use.,dresses,328.03,C:\Projects\MultiModelSearch\src\..\data\images\0133.jpg
+134,yellow denim dress,yellow dress with cushioning for everyday use.,dresses,325.3,C:\Projects\MultiModelSearch\src\..\data\images\0134.jpg
+135,white sneakers - durable,Comfortable durable sneakers that is great for hiking.,misc,172.84,C:\Projects\MultiModelSearch\src\..\data\images\0135.jpg
+136,Astra running shoes,"Premium running shoes by Astra, suitable for hiking.",shoes,212.12,C:\Projects\MultiModelSearch\src\..\data\images\0136.jpg
+137,green dress - durable,Comfortable durable dress that is great for hiking.,dresses,385.04,C:\Projects\MultiModelSearch\src\..\data\images\0137.jpg
+138,Boreal dress,"Premium dress by Boreal, suitable for casual wear.",dresses,177.79,C:\Projects\MultiModelSearch\src\..\data\images\0138.jpg
+139,gray denim jeans,gray jeans with water resistance for everyday use.,bottoms,135.66,C:\Projects\MultiModelSearch\src\..\data\images\0139.jpg
+140,black handbag - breathable,Comfortable breathable handbag that is great for office wear.,bags,59.41,C:\Projects\MultiModelSearch\src\..\data\images\0140.jpg
+141,Crescent backpack,"Premium backpack by Crescent, suitable for running.",misc,252.67,C:\Projects\MultiModelSearch\src\..\data\images\0141.jpg
+142,brown denim handbag,brown handbag with water resistance for everyday use.,bags,298.54,C:\Projects\MultiModelSearch\src\..\data\images\0142.jpg
+143,yellow backpack - stylish,Comfortable stylish backpack that is great for casual wear.,misc,284.53,C:\Projects\MultiModelSearch\src\..\data\images\0143.jpg
+144,white t-shirt - stylish,Comfortable stylish t-shirt that is great for casual wear.,tops,214.09,C:\Projects\MultiModelSearch\src\..\data\images\0144.jpg
+145,Crescent backpack,"Premium backpack by Crescent, suitable for casual wear.",misc,397.23,C:\Projects\MultiModelSearch\src\..\data\images\0145.jpg
+146,Crescent dress,"Premium dress by Crescent, suitable for casual wear.",dresses,301.78,C:\Projects\MultiModelSearch\src\..\data\images\0146.jpg
+147,Boreal backpack,"Premium backpack by Boreal, suitable for hiking.",misc,102.91,C:\Projects\MultiModelSearch\src\..\data\images\0147.jpg
+148,brown canvas running shoes,brown running shoes with water resistance for everyday use.,shoes,70.96,C:\Projects\MultiModelSearch\src\..\data\images\0148.jpg
+149,yellow synthetic running shoes,yellow running shoes with stretch fit for everyday use.,shoes,99.23,C:\Projects\MultiModelSearch\src\..\data\images\0149.jpg
+150,Dynamo handbag,"Premium handbag by Dynamo, suitable for casual wear.",bags,212.09,C:\Projects\MultiModelSearch\src\..\data\images\0150.jpg
+151,red jeans - breathable,Comfortable breathable jeans that is great for hiking.,bottoms,386.99,C:\Projects\MultiModelSearch\src\..\data\images\0151.jpg
+152,Astra handbag,"Premium handbag by Astra, suitable for hiking.",bags,113.88,C:\Projects\MultiModelSearch\src\..\data\images\0152.jpg
+153,gray leather jacket - breathable,Comfortable breathable leather jacket that is great for hiking.,outerwear,247.25,C:\Projects\MultiModelSearch\src\..\data\images\0153.jpg
+154,white denim t-shirt,white t-shirt with extra pockets for everyday use.,tops,58.54,C:\Projects\MultiModelSearch\src\..\data\images\0154.jpg
+155,Dynamo leather jacket,"Premium leather jacket by Dynamo, suitable for hiking.",outerwear,51.58,C:\Projects\MultiModelSearch\src\..\data\images\0155.jpg
+156,blue leather handbag,blue handbag with cushioning for everyday use.,bags,109.41,C:\Projects\MultiModelSearch\src\..\data\images\0156.jpg
+157,green dress - durable,Comfortable durable dress that is great for hiking.,dresses,178.22,C:\Projects\MultiModelSearch\src\..\data\images\0157.jpg
+158,gray handbag - breathable,Comfortable breathable handbag that is great for office wear.,bags,90.81,C:\Projects\MultiModelSearch\src\..\data\images\0158.jpg
+159,white canvas jeans,white jeans with stretch fit for everyday use.,bottoms,266.51,C:\Projects\MultiModelSearch\src\..\data\images\0159.jpg
+160,green canvas running shoes,green running shoes with stretch fit for everyday use.,shoes,241.24,C:\Projects\MultiModelSearch\src\..\data\images\0160.jpg
+161,green canvas t-shirt,green t-shirt with water resistance for everyday use.,tops,171.47,C:\Projects\MultiModelSearch\src\..\data\images\0161.jpg
+162,Dynamo backpack,"Premium backpack by Dynamo, suitable for casual wear.",misc,226.28,C:\Projects\MultiModelSearch\src\..\data\images\0162.jpg
+163,gray leather jacket - durable,Comfortable durable leather jacket that is great for office wear.,outerwear,234.01,C:\Projects\MultiModelSearch\src\..\data\images\0163.jpg
+164,blue leather jacket - breathable,Comfortable breathable leather jacket that is great for running.,outerwear,19.01,C:\Projects\MultiModelSearch\src\..\data\images\0164.jpg
+165,Dynamo leather jacket,"Premium leather jacket by Dynamo, suitable for hiking.",outerwear,31.41,C:\Projects\MultiModelSearch\src\..\data\images\0165.jpg
+166,green handbag - lightweight,Comfortable lightweight handbag that is great for hiking.,bags,255.5,C:\Projects\MultiModelSearch\src\..\data\images\0166.jpg
+167,green sneakers - lightweight,Comfortable lightweight sneakers that is great for hiking.,misc,41.42,C:\Projects\MultiModelSearch\src\..\data\images\0167.jpg
+168,red backpack - stylish,Comfortable stylish backpack that is great for casual wear.,misc,300.02,C:\Projects\MultiModelSearch\src\..\data\images\0168.jpg
+169,red jeans - breathable,Comfortable breathable jeans that is great for running.,bottoms,376.15,C:\Projects\MultiModelSearch\src\..\data\images\0169.jpg
+170,gray synthetic t-shirt,gray t-shirt with water resistance for everyday use.,tops,86.21,C:\Projects\MultiModelSearch\src\..\data\images\0170.jpg
+171,brown sneakers - durable,Comfortable durable sneakers that is great for casual wear.,misc,227.74,C:\Projects\MultiModelSearch\src\..\data\images\0171.jpg
+172,Boreal jeans,"Premium jeans by Boreal, suitable for office wear.",bottoms,19.06,C:\Projects\MultiModelSearch\src\..\data\images\0172.jpg
+173,blue sneakers - durable,Comfortable durable sneakers that is great for running.,misc,141.23,C:\Projects\MultiModelSearch\src\..\data\images\0173.jpg
+174,black denim leather jacket,black leather jacket with extra pockets for everyday use.,outerwear,141.51,C:\Projects\MultiModelSearch\src\..\data\images\0174.jpg
+175,blue canvas sneakers,blue sneakers with extra pockets for everyday use.,misc,132.27,C:\Projects\MultiModelSearch\src\..\data\images\0175.jpg
+176,green leather jacket - durable,Comfortable durable leather jacket that is great for office wear.,outerwear,249.93,C:\Projects\MultiModelSearch\src\..\data\images\0176.jpg
+177,blue leather handbag,blue handbag with stretch fit for everyday use.,bags,375.73,C:\Projects\MultiModelSearch\src\..\data\images\0177.jpg
+178,Crescent running shoes,"Premium running shoes by Crescent, suitable for office wear.",shoes,111.2,C:\Projects\MultiModelSearch\src\..\data\images\0178.jpg
+179,brown leather jacket - durable,Comfortable durable leather jacket that is great for office wear.,outerwear,353.34,C:\Projects\MultiModelSearch\src\..\data\images\0179.jpg
+180,brown backpack - breathable,Comfortable breathable backpack that is great for office wear.,misc,312.86,C:\Projects\MultiModelSearch\src\..\data\images\0180.jpg
+181,brown running shoes - durable,Comfortable durable running shoes that is great for running.,shoes,236.49,C:\Projects\MultiModelSearch\src\..\data\images\0181.jpg
+182,Boreal backpack,"Premium backpack by Boreal, suitable for running.",misc,77.36,C:\Projects\MultiModelSearch\src\..\data\images\0182.jpg
+183,gray synthetic sneakers,gray sneakers with cushioning for everyday use.,misc,131.83,C:\Projects\MultiModelSearch\src\..\data\images\0183.jpg
+184,Boreal dress,"Premium dress by Boreal, suitable for running.",dresses,228.59,C:\Projects\MultiModelSearch\src\..\data\images\0184.jpg
+185,blue t-shirt - stylish,Comfortable stylish t-shirt that is great for office wear.,tops,339.61,C:\Projects\MultiModelSearch\src\..\data\images\0185.jpg
+186,blue canvas sneakers,blue sneakers with stretch fit for everyday use.,misc,155.86,C:\Projects\MultiModelSearch\src\..\data\images\0186.jpg
+187,red t-shirt - breathable,Comfortable breathable t-shirt that is great for office wear.,tops,398.67,C:\Projects\MultiModelSearch\src\..\data\images\0187.jpg
+188,brown jeans - lightweight,Comfortable lightweight jeans that is great for running.,bottoms,212.63,C:\Projects\MultiModelSearch\src\..\data\images\0188.jpg
+189,Dynamo dress,"Premium dress by Dynamo, suitable for office wear.",dresses,188.24,C:\Projects\MultiModelSearch\src\..\data\images\0189.jpg
+190,Boreal dress,"Premium dress by Boreal, suitable for office wear.",dresses,191.98,C:\Projects\MultiModelSearch\src\..\data\images\0190.jpg
+191,blue handbag - lightweight,Comfortable lightweight handbag that is great for casual wear.,bags,359.8,C:\Projects\MultiModelSearch\src\..\data\images\0191.jpg
+192,Astra handbag,"Premium handbag by Astra, suitable for casual wear.",bags,56.86,C:\Projects\MultiModelSearch\src\..\data\images\0192.jpg
+193,Astra jeans,"Premium jeans by Astra, suitable for hiking.",bottoms,259.91,C:\Projects\MultiModelSearch\src\..\data\images\0193.jpg
+194,Boreal leather jacket,"Premium leather jacket by Boreal, suitable for casual wear.",outerwear,261.83,C:\Projects\MultiModelSearch\src\..\data\images\0194.jpg
+195,green leather handbag,green handbag with water resistance for everyday use.,bags,318.92,C:\Projects\MultiModelSearch\src\..\data\images\0195.jpg
+196,yellow t-shirt - lightweight,Comfortable lightweight t-shirt that is great for hiking.,tops,108.57,C:\Projects\MultiModelSearch\src\..\data\images\0196.jpg
+197,red sneakers - durable,Comfortable durable sneakers that is great for office wear.,misc,115.8,C:\Projects\MultiModelSearch\src\..\data\images\0197.jpg
+198,yellow denim sneakers,yellow sneakers with water resistance for everyday use.,misc,93.9,C:\Projects\MultiModelSearch\src\..\data\images\0198.jpg
+199,black jeans - stylish,Comfortable stylish jeans that is great for casual wear.,bottoms,388.97,C:\Projects\MultiModelSearch\src\..\data\images\0199.jpg
+200,black sneakers - durable,Comfortable durable sneakers that is great for hiking.,misc,345.92,C:\Projects\MultiModelSearch\src\..\data\images\0200.jpg
+201,Dynamo handbag,"Premium handbag by Dynamo, suitable for office wear.",bags,269.21,C:\Projects\MultiModelSearch\src\..\data\images\0201.jpg
+202,blue canvas sneakers,blue sneakers with water resistance for everyday use.,misc,100.27,C:\Projects\MultiModelSearch\src\..\data\images\0202.jpg
+203,Crescent jeans,"Premium jeans by Crescent, suitable for hiking.",bottoms,320.34,C:\Projects\MultiModelSearch\src\..\data\images\0203.jpg
+204,white t-shirt - stylish,Comfortable stylish t-shirt that is great for running.,tops,103.36,C:\Projects\MultiModelSearch\src\..\data\images\0204.jpg
+205,blue t-shirt - durable,Comfortable durable t-shirt that is great for hiking.,tops,83.17,C:\Projects\MultiModelSearch\src\..\data\images\0205.jpg
+206,gray leather running shoes,gray running shoes with extra pockets for everyday use.,shoes,29.58,C:\Projects\MultiModelSearch\src\..\data\images\0206.jpg
+207,yellow jeans - lightweight,Comfortable lightweight jeans that is great for running.,bottoms,137.1,C:\Projects\MultiModelSearch\src\..\data\images\0207.jpg
+208,gray canvas t-shirt,gray t-shirt with stretch fit for everyday use.,tops,380.56,C:\Projects\MultiModelSearch\src\..\data\images\0208.jpg
+209,yellow canvas t-shirt,yellow t-shirt with water resistance for everyday use.,tops,173.38,C:\Projects\MultiModelSearch\src\..\data\images\0209.jpg
+210,Astra backpack,"Premium backpack by Astra, suitable for running.",misc,124.03,C:\Projects\MultiModelSearch\src\..\data\images\0210.jpg
+211,black leather jeans,black jeans with stretch fit for everyday use.,bottoms,99.53,C:\Projects\MultiModelSearch\src\..\data\images\0211.jpg
+212,Crescent jeans,"Premium jeans by Crescent, suitable for hiking.",bottoms,317.73,C:\Projects\MultiModelSearch\src\..\data\images\0212.jpg
+213,Astra leather jacket,"Premium leather jacket by Astra, suitable for running.",outerwear,284.24,C:\Projects\MultiModelSearch\src\..\data\images\0213.jpg
+214,white denim leather jacket,white leather jacket with water resistance for everyday use.,outerwear,328.95,C:\Projects\MultiModelSearch\src\..\data\images\0214.jpg
+215,Crescent sneakers,"Premium sneakers by Crescent, suitable for office wear.",misc,228.25,C:\Projects\MultiModelSearch\src\..\data\images\0215.jpg
+216,white leather jeans,white jeans with stretch fit for everyday use.,bottoms,62.12,C:\Projects\MultiModelSearch\src\..\data\images\0216.jpg
+217,black leather jacket - stylish,Comfortable stylish leather jacket that is great for running.,outerwear,106.62,C:\Projects\MultiModelSearch\src\..\data\images\0217.jpg
+218,black leather t-shirt,black t-shirt with stretch fit for everyday use.,tops,138.97,C:\Projects\MultiModelSearch\src\..\data\images\0218.jpg
+219,green canvas jeans,green jeans with stretch fit for everyday use.,bottoms,160.96,C:\Projects\MultiModelSearch\src\..\data\images\0219.jpg
+220,brown synthetic backpack,brown backpack with cushioning for everyday use.,misc,87.87,C:\Projects\MultiModelSearch\src\..\data\images\0220.jpg
+221,blue canvas jeans,blue jeans with stretch fit for everyday use.,bottoms,351.86,C:\Projects\MultiModelSearch\src\..\data\images\0221.jpg
+222,red denim backpack,red backpack with water resistance for everyday use.,misc,122.79,C:\Projects\MultiModelSearch\src\..\data\images\0222.jpg
+223,Crescent handbag,"Premium handbag by Crescent, suitable for running.",bags,118.74,C:\Projects\MultiModelSearch\src\..\data\images\0223.jpg
+224,green backpack - lightweight,Comfortable lightweight backpack that is great for office wear.,misc,56.17,C:\Projects\MultiModelSearch\src\..\data\images\0224.jpg
+225,brown denim dress,brown dress with water resistance for everyday use.,dresses,71.31,C:\Projects\MultiModelSearch\src\..\data\images\0225.jpg
+226,blue sneakers - durable,Comfortable durable sneakers that is great for office wear.,misc,168.73,C:\Projects\MultiModelSearch\src\..\data\images\0226.jpg
+227,green handbag - breathable,Comfortable breathable handbag that is great for running.,bags,19.79,C:\Projects\MultiModelSearch\src\..\data\images\0227.jpg
+228,Crescent running shoes,"Premium running shoes by Crescent, suitable for casual wear.",shoes,22.02,C:\Projects\MultiModelSearch\src\..\data\images\0228.jpg
+229,brown running shoes - lightweight,Comfortable lightweight running shoes that is great for running.,shoes,237.03,C:\Projects\MultiModelSearch\src\..\data\images\0229.jpg
+230,white denim t-shirt,white t-shirt with cushioning for everyday use.,tops,200.73,C:\Projects\MultiModelSearch\src\..\data\images\0230.jpg
+231,blue dress - lightweight,Comfortable lightweight dress that is great for running.,dresses,277.31,C:\Projects\MultiModelSearch\src\..\data\images\0231.jpg
+232,gray dress - stylish,Comfortable stylish dress that is great for casual wear.,dresses,55.11,C:\Projects\MultiModelSearch\src\..\data\images\0232.jpg
+233,black handbag - breathable,Comfortable breathable handbag that is great for office wear.,bags,155.16,C:\Projects\MultiModelSearch\src\..\data\images\0233.jpg
+234,white jeans - stylish,Comfortable stylish jeans that is great for office wear.,bottoms,194.26,C:\Projects\MultiModelSearch\src\..\data\images\0234.jpg
+235,white synthetic running shoes,white running shoes with water resistance for everyday use.,shoes,186.79,C:\Projects\MultiModelSearch\src\..\data\images\0235.jpg
+236,yellow dress - durable,Comfortable durable dress that is great for office wear.,dresses,328.47,C:\Projects\MultiModelSearch\src\..\data\images\0236.jpg
+237,yellow canvas sneakers,yellow sneakers with water resistance for everyday use.,misc,301.97,C:\Projects\MultiModelSearch\src\..\data\images\0237.jpg
+238,blue leather dress,blue dress with stretch fit for everyday use.,dresses,341.26,C:\Projects\MultiModelSearch\src\..\data\images\0238.jpg
+239,brown synthetic backpack,brown backpack with cushioning for everyday use.,misc,163.66,C:\Projects\MultiModelSearch\src\..\data\images\0239.jpg
+240,red running shoes - stylish,Comfortable stylish running shoes that is great for casual wear.,shoes,318.11,C:\Projects\MultiModelSearch\src\..\data\images\0240.jpg
+241,brown sneakers - lightweight,Comfortable lightweight sneakers that is great for casual wear.,misc,313.47,C:\Projects\MultiModelSearch\src\..\data\images\0241.jpg
+242,red leather jacket - lightweight,Comfortable lightweight leather jacket that is great for casual wear.,outerwear,106.83,C:\Projects\MultiModelSearch\src\..\data\images\0242.jpg
+243,Boreal leather jacket,"Premium leather jacket by Boreal, suitable for running.",outerwear,317.88,C:\Projects\MultiModelSearch\src\..\data\images\0243.jpg
+244,Astra backpack,"Premium backpack by Astra, suitable for casual wear.",misc,169.49,C:\Projects\MultiModelSearch\src\..\data\images\0244.jpg
+245,red jeans - durable,Comfortable durable jeans that is great for office wear.,bottoms,382.85,C:\Projects\MultiModelSearch\src\..\data\images\0245.jpg
+246,gray jeans - lightweight,Comfortable lightweight jeans that is great for casual wear.,bottoms,397.71,C:\Projects\MultiModelSearch\src\..\data\images\0246.jpg
+247,yellow canvas running shoes,yellow running shoes with cushioning for everyday use.,shoes,370.92,C:\Projects\MultiModelSearch\src\..\data\images\0247.jpg
+248,red t-shirt - breathable,Comfortable breathable t-shirt that is great for running.,tops,51.1,C:\Projects\MultiModelSearch\src\..\data\images\0248.jpg
+249,black synthetic handbag,black handbag with cushioning for everyday use.,bags,392.2,C:\Projects\MultiModelSearch\src\..\data\images\0249.jpg
+250,Boreal running shoes,"Premium running shoes by Boreal, suitable for office wear.",shoes,34.59,C:\Projects\MultiModelSearch\src\..\data\images\0250.jpg
+251,Crescent running shoes,"Premium running shoes by Crescent, suitable for casual wear.",shoes,170.87,C:\Projects\MultiModelSearch\src\..\data\images\0251.jpg
+252,Astra handbag,"Premium handbag by Astra, suitable for running.",bags,206.52,C:\Projects\MultiModelSearch\src\..\data\images\0252.jpg
+253,Dynamo t-shirt,"Premium t-shirt by Dynamo, suitable for running.",tops,374.91,C:\Projects\MultiModelSearch\src\..\data\images\0253.jpg
+254,Astra sneakers,"Premium sneakers by Astra, suitable for hiking.",misc,247.81,C:\Projects\MultiModelSearch\src\..\data\images\0254.jpg
+255,green synthetic backpack,green backpack with cushioning for everyday use.,misc,365.07,C:\Projects\MultiModelSearch\src\..\data\images\0255.jpg
+256,Boreal running shoes,"Premium running shoes by Boreal, suitable for hiking.",shoes,181.54,C:\Projects\MultiModelSearch\src\..\data\images\0256.jpg
+257,yellow synthetic jeans,yellow jeans with water resistance for everyday use.,bottoms,301.61,C:\Projects\MultiModelSearch\src\..\data\images\0257.jpg
+258,Crescent sneakers,"Premium sneakers by Crescent, suitable for running.",misc,104.79,C:\Projects\MultiModelSearch\src\..\data\images\0258.jpg
+259,blue canvas handbag,blue handbag with water resistance for everyday use.,bags,291.26,C:\Projects\MultiModelSearch\src\..\data\images\0259.jpg
+260,red denim running shoes,red running shoes with extra pockets for everyday use.,shoes,146.75,C:\Projects\MultiModelSearch\src\..\data\images\0260.jpg
+261,green denim jeans,green jeans with cushioning for everyday use.,bottoms,187.26,C:\Projects\MultiModelSearch\src\..\data\images\0261.jpg
+262,black synthetic sneakers,black sneakers with cushioning for everyday use.,misc,310.71,C:\Projects\MultiModelSearch\src\..\data\images\0262.jpg
+263,green canvas sneakers,green sneakers with stretch fit for everyday use.,misc,315.76,C:\Projects\MultiModelSearch\src\..\data\images\0263.jpg
+264,black leather jacket - durable,Comfortable durable leather jacket that is great for running.,outerwear,60.34,C:\Projects\MultiModelSearch\src\..\data\images\0264.jpg
+265,gray running shoes - stylish,Comfortable stylish running shoes that is great for casual wear.,shoes,73.2,C:\Projects\MultiModelSearch\src\..\data\images\0265.jpg
+266,green dress - breathable,Comfortable breathable dress that is great for running.,dresses,181.14,C:\Projects\MultiModelSearch\src\..\data\images\0266.jpg
+267,Dynamo dress,"Premium dress by Dynamo, suitable for casual wear.",dresses,259.89,C:\Projects\MultiModelSearch\src\..\data\images\0267.jpg
+268,Dynamo leather jacket,"Premium leather jacket by Dynamo, suitable for hiking.",outerwear,67.62,C:\Projects\MultiModelSearch\src\..\data\images\0268.jpg
+269,gray leather running shoes,gray running shoes with water resistance for everyday use.,shoes,191.54,C:\Projects\MultiModelSearch\src\..\data\images\0269.jpg
+270,white synthetic dress,white dress with extra pockets for everyday use.,dresses,321.71,C:\Projects\MultiModelSearch\src\..\data\images\0270.jpg
+271,yellow jeans - lightweight,Comfortable lightweight jeans that is great for running.,bottoms,327.66,C:\Projects\MultiModelSearch\src\..\data\images\0271.jpg
+272,blue leather jacket - lightweight,Comfortable lightweight leather jacket that is great for casual wear.,outerwear,303.64,C:\Projects\MultiModelSearch\src\..\data\images\0272.jpg
+273,Dynamo backpack,"Premium backpack by Dynamo, suitable for office wear.",misc,234.15,C:\Projects\MultiModelSearch\src\..\data\images\0273.jpg
+274,black denim dress,black dress with water resistance for everyday use.,dresses,284.68,C:\Projects\MultiModelSearch\src\..\data\images\0274.jpg
+275,Boreal t-shirt,"Premium t-shirt by Boreal, suitable for casual wear.",tops,382.05,C:\Projects\MultiModelSearch\src\..\data\images\0275.jpg
+276,gray leather leather jacket,gray leather jacket with extra pockets for everyday use.,outerwear,367.21,C:\Projects\MultiModelSearch\src\..\data\images\0276.jpg
+277,green jeans - lightweight,Comfortable lightweight jeans that is great for casual wear.,bottoms,196.99,C:\Projects\MultiModelSearch\src\..\data\images\0277.jpg
+278,green dress - stylish,Comfortable stylish dress that is great for running.,dresses,388.59,C:\Projects\MultiModelSearch\src\..\data\images\0278.jpg
+279,Crescent sneakers,"Premium sneakers by Crescent, suitable for office wear.",misc,80.42,C:\Projects\MultiModelSearch\src\..\data\images\0279.jpg
+280,black synthetic handbag,black handbag with water resistance for everyday use.,bags,385.08,C:\Projects\MultiModelSearch\src\..\data\images\0280.jpg
+281,brown canvas dress,brown dress with cushioning for everyday use.,dresses,398.67,C:\Projects\MultiModelSearch\src\..\data\images\0281.jpg
+282,gray leather backpack,gray backpack with cushioning for everyday use.,misc,217.01,C:\Projects\MultiModelSearch\src\..\data\images\0282.jpg
+283,white sneakers - breathable,Comfortable breathable sneakers that is great for office wear.,misc,158.51,C:\Projects\MultiModelSearch\src\..\data\images\0283.jpg
+284,yellow canvas leather jacket,yellow leather jacket with cushioning for everyday use.,outerwear,192.44,C:\Projects\MultiModelSearch\src\..\data\images\0284.jpg
+285,black t-shirt - lightweight,Comfortable lightweight t-shirt that is great for casual wear.,tops,331.75,C:\Projects\MultiModelSearch\src\..\data\images\0285.jpg
+286,brown dress - stylish,Comfortable stylish dress that is great for hiking.,dresses,89.0,C:\Projects\MultiModelSearch\src\..\data\images\0286.jpg
+287,brown canvas handbag,brown handbag with extra pockets for everyday use.,bags,151.16,C:\Projects\MultiModelSearch\src\..\data\images\0287.jpg
+288,Crescent backpack,"Premium backpack by Crescent, suitable for hiking.",misc,227.24,C:\Projects\MultiModelSearch\src\..\data\images\0288.jpg
+289,blue denim running shoes,blue running shoes with stretch fit for everyday use.,shoes,144.14,C:\Projects\MultiModelSearch\src\..\data\images\0289.jpg
+290,white canvas sneakers,white sneakers with cushioning for everyday use.,misc,346.72,C:\Projects\MultiModelSearch\src\..\data\images\0290.jpg
+291,Astra t-shirt,"Premium t-shirt by Astra, suitable for running.",tops,198.26,C:\Projects\MultiModelSearch\src\..\data\images\0291.jpg
+292,yellow dress - lightweight,Comfortable lightweight dress that is great for running.,dresses,379.1,C:\Projects\MultiModelSearch\src\..\data\images\0292.jpg
+293,blue denim handbag,blue handbag with extra pockets for everyday use.,bags,257.81,C:\Projects\MultiModelSearch\src\..\data\images\0293.jpg
+294,Dynamo backpack,"Premium backpack by Dynamo, suitable for casual wear.",misc,371.79,C:\Projects\MultiModelSearch\src\..\data\images\0294.jpg
+295,Crescent backpack,"Premium backpack by Crescent, suitable for casual wear.",misc,159.52,C:\Projects\MultiModelSearch\src\..\data\images\0295.jpg
+296,red handbag - stylish,Comfortable stylish handbag that is great for office wear.,bags,143.02,C:\Projects\MultiModelSearch\src\..\data\images\0296.jpg
+297,Dynamo backpack,"Premium backpack by Dynamo, suitable for running.",misc,328.0,C:\Projects\MultiModelSearch\src\..\data\images\0297.jpg
+298,Crescent backpack,"Premium backpack by Crescent, suitable for office wear.",misc,358.85,C:\Projects\MultiModelSearch\src\..\data\images\0298.jpg
+299,red leather dress,red dress with cushioning for everyday use.,dresses,376.74,C:\Projects\MultiModelSearch\src\..\data\images\0299.jpg
+300,black leather t-shirt,black t-shirt with extra pockets for everyday use.,tops,340.29,C:\Projects\MultiModelSearch\src\..\data\images\0300.jpg
+301,Dynamo jeans,"Premium jeans by Dynamo, suitable for casual wear.",bottoms,240.83,C:\Projects\MultiModelSearch\src\..\data\images\0301.jpg
+302,blue leather jacket - lightweight,Comfortable lightweight leather jacket that is great for casual wear.,outerwear,31.82,C:\Projects\MultiModelSearch\src\..\data\images\0302.jpg
+303,Astra handbag,"Premium handbag by Astra, suitable for office wear.",bags,245.07,C:\Projects\MultiModelSearch\src\..\data\images\0303.jpg
+304,yellow denim running shoes,yellow running shoes with cushioning for everyday use.,shoes,133.72,C:\Projects\MultiModelSearch\src\..\data\images\0304.jpg
+305,gray sneakers - durable,Comfortable durable sneakers that is great for casual wear.,misc,40.72,C:\Projects\MultiModelSearch\src\..\data\images\0305.jpg
+306,Dynamo dress,"Premium dress by Dynamo, suitable for casual wear.",dresses,198.17,C:\Projects\MultiModelSearch\src\..\data\images\0306.jpg
+307,gray jeans - stylish,Comfortable stylish jeans that is great for office wear.,bottoms,357.63,C:\Projects\MultiModelSearch\src\..\data\images\0307.jpg
+308,blue leather jeans,blue jeans with cushioning for everyday use.,bottoms,372.59,C:\Projects\MultiModelSearch\src\..\data\images\0308.jpg
+309,yellow leather handbag,yellow handbag with stretch fit for everyday use.,bags,313.23,C:\Projects\MultiModelSearch\src\..\data\images\0309.jpg
+310,yellow sneakers - stylish,Comfortable stylish sneakers that is great for hiking.,misc,249.34,C:\Projects\MultiModelSearch\src\..\data\images\0310.jpg
+311,Dynamo running shoes,"Premium running shoes by Dynamo, suitable for hiking.",shoes,273.87,C:\Projects\MultiModelSearch\src\..\data\images\0311.jpg
+312,brown leather jacket - breathable,Comfortable breathable leather jacket that is great for casual wear.,outerwear,385.91,C:\Projects\MultiModelSearch\src\..\data\images\0312.jpg
+313,Dynamo sneakers,"Premium sneakers by Dynamo, suitable for running.",misc,347.33,C:\Projects\MultiModelSearch\src\..\data\images\0313.jpg
+314,yellow denim jeans,yellow jeans with extra pockets for everyday use.,bottoms,223.47,C:\Projects\MultiModelSearch\src\..\data\images\0314.jpg
+315,gray denim running shoes,gray running shoes with stretch fit for everyday use.,shoes,192.45,C:\Projects\MultiModelSearch\src\..\data\images\0315.jpg
+316,green leather running shoes,green running shoes with water resistance for everyday use.,shoes,396.99,C:\Projects\MultiModelSearch\src\..\data\images\0316.jpg
+317,Dynamo dress,"Premium dress by Dynamo, suitable for hiking.",dresses,374.41,C:\Projects\MultiModelSearch\src\..\data\images\0317.jpg
+318,red dress - lightweight,Comfortable lightweight dress that is great for running.,dresses,39.34,C:\Projects\MultiModelSearch\src\..\data\images\0318.jpg
+319,blue synthetic dress,blue dress with water resistance for everyday use.,dresses,78.4,C:\Projects\MultiModelSearch\src\..\data\images\0319.jpg
+320,white t-shirt - durable,Comfortable durable t-shirt that is great for running.,tops,159.3,C:\Projects\MultiModelSearch\src\..\data\images\0320.jpg
+321,gray leather dress,gray dress with extra pockets for everyday use.,dresses,375.78,C:\Projects\MultiModelSearch\src\..\data\images\0321.jpg
+322,white handbag - stylish,Comfortable stylish handbag that is great for hiking.,bags,48.0,C:\Projects\MultiModelSearch\src\..\data\images\0322.jpg
+323,Astra jeans,"Premium jeans by Astra, suitable for office wear.",bottoms,127.37,C:\Projects\MultiModelSearch\src\..\data\images\0323.jpg
+324,red leather sneakers,red sneakers with extra pockets for everyday use.,misc,61.58,C:\Projects\MultiModelSearch\src\..\data\images\0324.jpg
+325,red canvas handbag,red handbag with stretch fit for everyday use.,bags,82.65,C:\Projects\MultiModelSearch\src\..\data\images\0325.jpg
+326,Astra dress,"Premium dress by Astra, suitable for running.",dresses,94.1,C:\Projects\MultiModelSearch\src\..\data\images\0326.jpg
+327,Astra running shoes,"Premium running shoes by Astra, suitable for casual wear.",shoes,302.87,C:\Projects\MultiModelSearch\src\..\data\images\0327.jpg
+328,Dynamo dress,"Premium dress by Dynamo, suitable for running.",dresses,204.15,C:\Projects\MultiModelSearch\src\..\data\images\0328.jpg
+329,red leather jacket - lightweight,Comfortable lightweight leather jacket that is great for running.,outerwear,71.52,C:\Projects\MultiModelSearch\src\..\data\images\0329.jpg
+330,white leather t-shirt,white t-shirt with cushioning for everyday use.,tops,101.71,C:\Projects\MultiModelSearch\src\..\data\images\0330.jpg
+331,white t-shirt - stylish,Comfortable stylish t-shirt that is great for casual wear.,tops,174.24,C:\Projects\MultiModelSearch\src\..\data\images\0331.jpg
+332,brown leather backpack,brown backpack with extra pockets for everyday use.,misc,176.46,C:\Projects\MultiModelSearch\src\..\data\images\0332.jpg
+333,green denim jeans,green jeans with water resistance for everyday use.,bottoms,174.63,C:\Projects\MultiModelSearch\src\..\data\images\0333.jpg
+334,black leather jacket - lightweight,Comfortable lightweight leather jacket that is great for hiking.,outerwear,259.31,C:\Projects\MultiModelSearch\src\..\data\images\0334.jpg
+335,black handbag - durable,Comfortable durable handbag that is great for office wear.,bags,89.4,C:\Projects\MultiModelSearch\src\..\data\images\0335.jpg
+336,red canvas sneakers,red sneakers with water resistance for everyday use.,misc,23.25,C:\Projects\MultiModelSearch\src\..\data\images\0336.jpg
+337,white leather jacket - durable,Comfortable durable leather jacket that is great for office wear.,outerwear,358.86,C:\Projects\MultiModelSearch\src\..\data\images\0337.jpg
+338,black running shoes - stylish,Comfortable stylish running shoes that is great for hiking.,shoes,219.18,C:\Projects\MultiModelSearch\src\..\data\images\0338.jpg
+339,Astra t-shirt,"Premium t-shirt by Astra, suitable for running.",tops,361.56,C:\Projects\MultiModelSearch\src\..\data\images\0339.jpg
+340,Dynamo t-shirt,"Premium t-shirt by Dynamo, suitable for hiking.",tops,263.9,C:\Projects\MultiModelSearch\src\..\data\images\0340.jpg
+341,yellow synthetic leather jacket,yellow leather jacket with water resistance for everyday use.,outerwear,103.43,C:\Projects\MultiModelSearch\src\..\data\images\0341.jpg
+342,red leather backpack,red backpack with water resistance for everyday use.,misc,387.94,C:\Projects\MultiModelSearch\src\..\data\images\0342.jpg
+343,gray canvas dress,gray dress with cushioning for everyday use.,dresses,125.46,C:\Projects\MultiModelSearch\src\..\data\images\0343.jpg
+344,brown backpack - breathable,Comfortable breathable backpack that is great for running.,misc,150.02,C:\Projects\MultiModelSearch\src\..\data\images\0344.jpg
+345,Boreal t-shirt,"Premium t-shirt by Boreal, suitable for hiking.",tops,43.37,C:\Projects\MultiModelSearch\src\..\data\images\0345.jpg
+346,red canvas handbag,red handbag with stretch fit for everyday use.,bags,311.69,C:\Projects\MultiModelSearch\src\..\data\images\0346.jpg
+347,Astra backpack,"Premium backpack by Astra, suitable for casual wear.",misc,345.17,C:\Projects\MultiModelSearch\src\..\data\images\0347.jpg
+348,red jeans - durable,Comfortable durable jeans that is great for office wear.,bottoms,305.17,C:\Projects\MultiModelSearch\src\..\data\images\0348.jpg
+349,brown canvas handbag,brown handbag with cushioning for everyday use.,bags,118.55,C:\Projects\MultiModelSearch\src\..\data\images\0349.jpg
+350,Dynamo sneakers,"Premium sneakers by Dynamo, suitable for hiking.",misc,335.43,C:\Projects\MultiModelSearch\src\..\data\images\0350.jpg
+351,Crescent dress,"Premium dress by Crescent, suitable for office wear.",dresses,204.06,C:\Projects\MultiModelSearch\src\..\data\images\0351.jpg
+352,Boreal sneakers,"Premium sneakers by Boreal, suitable for hiking.",misc,61.42,C:\Projects\MultiModelSearch\src\..\data\images\0352.jpg
+353,red backpack - lightweight,Comfortable lightweight backpack that is great for running.,misc,148.48,C:\Projects\MultiModelSearch\src\..\data\images\0353.jpg
+354,Astra t-shirt,"Premium t-shirt by Astra, suitable for office wear.",tops,308.02,C:\Projects\MultiModelSearch\src\..\data\images\0354.jpg
+355,black denim handbag,black handbag with extra pockets for everyday use.,bags,329.51,C:\Projects\MultiModelSearch\src\..\data\images\0355.jpg
+356,green handbag - lightweight,Comfortable lightweight handbag that is great for hiking.,bags,380.09,C:\Projects\MultiModelSearch\src\..\data\images\0356.jpg
+357,yellow canvas backpack,yellow backpack with extra pockets for everyday use.,misc,36.22,C:\Projects\MultiModelSearch\src\..\data\images\0357.jpg
+358,brown denim running shoes,brown running shoes with cushioning for everyday use.,shoes,323.32,C:\Projects\MultiModelSearch\src\..\data\images\0358.jpg
+359,Dynamo dress,"Premium dress by Dynamo, suitable for hiking.",dresses,334.12,C:\Projects\MultiModelSearch\src\..\data\images\0359.jpg
+360,Dynamo jeans,"Premium jeans by Dynamo, suitable for running.",bottoms,337.07,C:\Projects\MultiModelSearch\src\..\data\images\0360.jpg
+361,yellow backpack - lightweight,Comfortable lightweight backpack that is great for running.,misc,237.26,C:\Projects\MultiModelSearch\src\..\data\images\0361.jpg
+362,red backpack - lightweight,Comfortable lightweight backpack that is great for casual wear.,misc,320.26,C:\Projects\MultiModelSearch\src\..\data\images\0362.jpg
+363,red sneakers - stylish,Comfortable stylish sneakers that is great for office wear.,misc,332.67,C:\Projects\MultiModelSearch\src\..\data\images\0363.jpg
+364,black t-shirt - durable,Comfortable durable t-shirt that is great for office wear.,tops,361.55,C:\Projects\MultiModelSearch\src\..\data\images\0364.jpg
+365,red denim backpack,red backpack with cushioning for everyday use.,misc,373.17,C:\Projects\MultiModelSearch\src\..\data\images\0365.jpg
+366,red jeans - lightweight,Comfortable lightweight jeans that is great for casual wear.,bottoms,131.76,C:\Projects\MultiModelSearch\src\..\data\images\0366.jpg
+367,gray backpack - breathable,Comfortable breathable backpack that is great for office wear.,misc,264.78,C:\Projects\MultiModelSearch\src\..\data\images\0367.jpg
+368,Dynamo handbag,"Premium handbag by Dynamo, suitable for office wear.",bags,395.16,C:\Projects\MultiModelSearch\src\..\data\images\0368.jpg
+369,gray sneakers - stylish,Comfortable stylish sneakers that is great for office wear.,misc,264.1,C:\Projects\MultiModelSearch\src\..\data\images\0369.jpg
+370,blue synthetic sneakers,blue sneakers with cushioning for everyday use.,misc,127.13,C:\Projects\MultiModelSearch\src\..\data\images\0370.jpg
+371,green sneakers - breathable,Comfortable breathable sneakers that is great for office wear.,misc,136.33,C:\Projects\MultiModelSearch\src\..\data\images\0371.jpg
+372,black synthetic jeans,black jeans with stretch fit for everyday use.,bottoms,362.21,C:\Projects\MultiModelSearch\src\..\data\images\0372.jpg
+373,Astra running shoes,"Premium running shoes by Astra, suitable for running.",shoes,362.57,C:\Projects\MultiModelSearch\src\..\data\images\0373.jpg
+374,Dynamo t-shirt,"Premium t-shirt by Dynamo, suitable for office wear.",tops,127.77,C:\Projects\MultiModelSearch\src\..\data\images\0374.jpg
+375,green t-shirt - durable,Comfortable durable t-shirt that is great for office wear.,tops,282.62,C:\Projects\MultiModelSearch\src\..\data\images\0375.jpg
+376,red dress - stylish,Comfortable stylish dress that is great for office wear.,dresses,257.78,C:\Projects\MultiModelSearch\src\..\data\images\0376.jpg
+377,white sneakers - lightweight,Comfortable lightweight sneakers that is great for office wear.,misc,144.89,C:\Projects\MultiModelSearch\src\..\data\images\0377.jpg
+378,Crescent running shoes,"Premium running shoes by Crescent, suitable for hiking.",shoes,304.3,C:\Projects\MultiModelSearch\src\..\data\images\0378.jpg
+379,Astra sneakers,"Premium sneakers by Astra, suitable for running.",misc,144.14,C:\Projects\MultiModelSearch\src\..\data\images\0379.jpg
+380,yellow canvas backpack,yellow backpack with cushioning for everyday use.,misc,262.58,C:\Projects\MultiModelSearch\src\..\data\images\0380.jpg
+381,black canvas t-shirt,black t-shirt with cushioning for everyday use.,tops,211.47,C:\Projects\MultiModelSearch\src\..\data\images\0381.jpg
+382,red jeans - stylish,Comfortable stylish jeans that is great for office wear.,bottoms,372.42,C:\Projects\MultiModelSearch\src\..\data\images\0382.jpg
+383,green sneakers - breathable,Comfortable breathable sneakers that is great for casual wear.,misc,34.19,C:\Projects\MultiModelSearch\src\..\data\images\0383.jpg
+384,white leather leather jacket,white leather jacket with extra pockets for everyday use.,outerwear,253.12,C:\Projects\MultiModelSearch\src\..\data\images\0384.jpg
+385,gray synthetic jeans,gray jeans with water resistance for everyday use.,bottoms,109.43,C:\Projects\MultiModelSearch\src\..\data\images\0385.jpg
+386,Dynamo backpack,"Premium backpack by Dynamo, suitable for hiking.",misc,362.88,C:\Projects\MultiModelSearch\src\..\data\images\0386.jpg
+387,Boreal t-shirt,"Premium t-shirt by Boreal, suitable for running.",tops,137.35,C:\Projects\MultiModelSearch\src\..\data\images\0387.jpg
+388,red sneakers - breathable,Comfortable breathable sneakers that is great for running.,misc,251.34,C:\Projects\MultiModelSearch\src\..\data\images\0388.jpg
+389,Astra handbag,"Premium handbag by Astra, suitable for hiking.",bags,76.51,C:\Projects\MultiModelSearch\src\..\data\images\0389.jpg
+390,blue dress - breathable,Comfortable breathable dress that is great for casual wear.,dresses,358.17,C:\Projects\MultiModelSearch\src\..\data\images\0390.jpg
+391,Boreal jeans,"Premium jeans by Boreal, suitable for hiking.",bottoms,207.89,C:\Projects\MultiModelSearch\src\..\data\images\0391.jpg
+392,Boreal leather jacket,"Premium leather jacket by Boreal, suitable for hiking.",outerwear,234.55,C:\Projects\MultiModelSearch\src\..\data\images\0392.jpg
+393,brown synthetic running shoes,brown running shoes with stretch fit for everyday use.,shoes,122.77,C:\Projects\MultiModelSearch\src\..\data\images\0393.jpg
+394,blue synthetic handbag,blue handbag with extra pockets for everyday use.,bags,331.05,C:\Projects\MultiModelSearch\src\..\data\images\0394.jpg
+395,red synthetic backpack,red backpack with water resistance for everyday use.,misc,37.45,C:\Projects\MultiModelSearch\src\..\data\images\0395.jpg
+396,Dynamo running shoes,"Premium running shoes by Dynamo, suitable for running.",shoes,23.07,C:\Projects\MultiModelSearch\src\..\data\images\0396.jpg
+397,yellow sneakers - breathable,Comfortable breathable sneakers that is great for running.,misc,159.08,C:\Projects\MultiModelSearch\src\..\data\images\0397.jpg
+398,gray jeans - durable,Comfortable durable jeans that is great for running.,bottoms,305.45,C:\Projects\MultiModelSearch\src\..\data\images\0398.jpg
+399,green backpack - durable,Comfortable durable backpack that is great for running.,misc,228.37,C:\Projects\MultiModelSearch\src\..\data\images\0399.jpg
+400,white t-shirt - breathable,Comfortable breathable t-shirt that is great for hiking.,tops,98.6,C:\Projects\MultiModelSearch\src\..\data\images\0400.jpg
+401,Astra leather jacket,"Premium leather jacket by Astra, suitable for hiking.",outerwear,301.78,C:\Projects\MultiModelSearch\src\..\data\images\0401.jpg
+402,yellow leather jacket - durable,Comfortable durable leather jacket that is great for casual wear.,outerwear,199.48,C:\Projects\MultiModelSearch\src\..\data\images\0402.jpg
+403,blue canvas running shoes,blue running shoes with water resistance for everyday use.,shoes,368.62,C:\Projects\MultiModelSearch\src\..\data\images\0403.jpg
+404,red leather jacket - durable,Comfortable durable leather jacket that is great for hiking.,outerwear,218.54,C:\Projects\MultiModelSearch\src\..\data\images\0404.jpg
+405,Astra dress,"Premium dress by Astra, suitable for hiking.",dresses,225.47,C:\Projects\MultiModelSearch\src\..\data\images\0405.jpg
+406,blue denim t-shirt,blue t-shirt with cushioning for everyday use.,tops,284.08,C:\Projects\MultiModelSearch\src\..\data\images\0406.jpg
+407,white synthetic running shoes,white running shoes with stretch fit for everyday use.,shoes,131.94,C:\Projects\MultiModelSearch\src\..\data\images\0407.jpg
+408,yellow leather backpack,yellow backpack with cushioning for everyday use.,misc,245.9,C:\Projects\MultiModelSearch\src\..\data\images\0408.jpg
+409,red leather jacket - breathable,Comfortable breathable leather jacket that is great for hiking.,outerwear,83.33,C:\Projects\MultiModelSearch\src\..\data\images\0409.jpg
+410,white leather jeans,white jeans with cushioning for everyday use.,bottoms,325.46,C:\Projects\MultiModelSearch\src\..\data\images\0410.jpg
+411,black leather backpack,black backpack with stretch fit for everyday use.,misc,104.54,C:\Projects\MultiModelSearch\src\..\data\images\0411.jpg
+412,brown canvas sneakers,brown sneakers with water resistance for everyday use.,misc,39.22,C:\Projects\MultiModelSearch\src\..\data\images\0412.jpg
+413,white jeans - durable,Comfortable durable jeans that is great for office wear.,bottoms,110.77,C:\Projects\MultiModelSearch\src\..\data\images\0413.jpg
+414,green t-shirt - durable,Comfortable durable t-shirt that is great for office wear.,tops,239.05,C:\Projects\MultiModelSearch\src\..\data\images\0414.jpg
+415,yellow synthetic t-shirt,yellow t-shirt with stretch fit for everyday use.,tops,40.8,C:\Projects\MultiModelSearch\src\..\data\images\0415.jpg
+416,red t-shirt - breathable,Comfortable breathable t-shirt that is great for hiking.,tops,348.28,C:\Projects\MultiModelSearch\src\..\data\images\0416.jpg
+417,brown synthetic backpack,brown backpack with stretch fit for everyday use.,misc,28.8,C:\Projects\MultiModelSearch\src\..\data\images\0417.jpg
+418,red handbag - lightweight,Comfortable lightweight handbag that is great for casual wear.,bags,213.09,C:\Projects\MultiModelSearch\src\..\data\images\0418.jpg
+419,black canvas leather jacket,black leather jacket with stretch fit for everyday use.,outerwear,25.69,C:\Projects\MultiModelSearch\src\..\data\images\0419.jpg
+420,red synthetic backpack,red backpack with stretch fit for everyday use.,misc,381.54,C:\Projects\MultiModelSearch\src\..\data\images\0420.jpg
+421,Boreal handbag,"Premium handbag by Boreal, suitable for hiking.",bags,307.74,C:\Projects\MultiModelSearch\src\..\data\images\0421.jpg
+422,Astra handbag,"Premium handbag by Astra, suitable for office wear.",bags,227.85,C:\Projects\MultiModelSearch\src\..\data\images\0422.jpg
+423,Astra handbag,"Premium handbag by Astra, suitable for office wear.",bags,19.1,C:\Projects\MultiModelSearch\src\..\data\images\0423.jpg
+424,blue leather handbag,blue handbag with stretch fit for everyday use.,bags,53.78,C:\Projects\MultiModelSearch\src\..\data\images\0424.jpg
+425,yellow leather backpack,yellow backpack with extra pockets for everyday use.,misc,67.33,C:\Projects\MultiModelSearch\src\..\data\images\0425.jpg
+426,white leather dress,white dress with stretch fit for everyday use.,dresses,396.97,C:\Projects\MultiModelSearch\src\..\data\images\0426.jpg
+427,white canvas handbag,white handbag with stretch fit for everyday use.,bags,125.48,C:\Projects\MultiModelSearch\src\..\data\images\0427.jpg
+428,green denim leather jacket,green leather jacket with stretch fit for everyday use.,outerwear,235.55,C:\Projects\MultiModelSearch\src\..\data\images\0428.jpg
+429,black jeans - stylish,Comfortable stylish jeans that is great for office wear.,bottoms,305.26,C:\Projects\MultiModelSearch\src\..\data\images\0429.jpg
+430,green synthetic sneakers,green sneakers with water resistance for everyday use.,misc,275.48,C:\Projects\MultiModelSearch\src\..\data\images\0430.jpg
+431,red leather jacket - breathable,Comfortable breathable leather jacket that is great for running.,outerwear,132.05,C:\Projects\MultiModelSearch\src\..\data\images\0431.jpg
+432,green synthetic backpack,green backpack with water resistance for everyday use.,misc,69.72,C:\Projects\MultiModelSearch\src\..\data\images\0432.jpg
+433,Astra running shoes,"Premium running shoes by Astra, suitable for office wear.",shoes,118.18,C:\Projects\MultiModelSearch\src\..\data\images\0433.jpg
+434,yellow dress - stylish,Comfortable stylish dress that is great for office wear.,dresses,379.46,C:\Projects\MultiModelSearch\src\..\data\images\0434.jpg
+435,gray t-shirt - durable,Comfortable durable t-shirt that is great for office wear.,tops,310.05,C:\Projects\MultiModelSearch\src\..\data\images\0435.jpg
+436,Boreal backpack,"Premium backpack by Boreal, suitable for casual wear.",misc,197.59,C:\Projects\MultiModelSearch\src\..\data\images\0436.jpg
+437,blue running shoes - stylish,Comfortable stylish running shoes that is great for casual wear.,shoes,285.2,C:\Projects\MultiModelSearch\src\..\data\images\0437.jpg
+438,blue leather backpack,blue backpack with cushioning for everyday use.,misc,298.16,C:\Projects\MultiModelSearch\src\..\data\images\0438.jpg
+439,gray leather jacket - stylish,Comfortable stylish leather jacket that is great for office wear.,outerwear,305.76,C:\Projects\MultiModelSearch\src\..\data\images\0439.jpg
+440,Astra t-shirt,"Premium t-shirt by Astra, suitable for hiking.",tops,305.85,C:\Projects\MultiModelSearch\src\..\data\images\0440.jpg
+441,brown synthetic jeans,brown jeans with water resistance for everyday use.,bottoms,76.19,C:\Projects\MultiModelSearch\src\..\data\images\0441.jpg
+442,red leather leather jacket,red leather jacket with extra pockets for everyday use.,outerwear,335.55,C:\Projects\MultiModelSearch\src\..\data\images\0442.jpg
+443,blue t-shirt - stylish,Comfortable stylish t-shirt that is great for hiking.,tops,124.56,C:\Projects\MultiModelSearch\src\..\data\images\0443.jpg
+444,Astra sneakers,"Premium sneakers by Astra, suitable for office wear.",misc,160.72,C:\Projects\MultiModelSearch\src\..\data\images\0444.jpg
+445,blue sneakers - stylish,Comfortable stylish sneakers that is great for hiking.,misc,25.91,C:\Projects\MultiModelSearch\src\..\data\images\0445.jpg
+446,gray leather running shoes,gray running shoes with cushioning for everyday use.,shoes,273.36,C:\Projects\MultiModelSearch\src\..\data\images\0446.jpg
+447,blue leather jacket - breathable,Comfortable breathable leather jacket that is great for hiking.,outerwear,20.16,C:\Projects\MultiModelSearch\src\..\data\images\0447.jpg
+448,white denim handbag,white handbag with water resistance for everyday use.,bags,37.34,C:\Projects\MultiModelSearch\src\..\data\images\0448.jpg
+449,white running shoes - stylish,Comfortable stylish running shoes that is great for office wear.,shoes,359.15,C:\Projects\MultiModelSearch\src\..\data\images\0449.jpg
+450,green dress - durable,Comfortable durable dress that is great for hiking.,dresses,345.19,C:\Projects\MultiModelSearch\src\..\data\images\0450.jpg
+451,gray sneakers - durable,Comfortable durable sneakers that is great for running.,misc,272.58,C:\Projects\MultiModelSearch\src\..\data\images\0451.jpg
+452,red canvas backpack,red backpack with stretch fit for everyday use.,misc,44.2,C:\Projects\MultiModelSearch\src\..\data\images\0452.jpg
+453,Crescent dress,"Premium dress by Crescent, suitable for casual wear.",dresses,386.81,C:\Projects\MultiModelSearch\src\..\data\images\0453.jpg
+454,black running shoes - lightweight,Comfortable lightweight running shoes that is great for office wear.,shoes,64.59,C:\Projects\MultiModelSearch\src\..\data\images\0454.jpg
+455,blue running shoes - breathable,Comfortable breathable running shoes that is great for hiking.,shoes,87.8,C:\Projects\MultiModelSearch\src\..\data\images\0455.jpg
+456,Boreal t-shirt,"Premium t-shirt by Boreal, suitable for running.",tops,369.42,C:\Projects\MultiModelSearch\src\..\data\images\0456.jpg
+457,Dynamo running shoes,"Premium running shoes by Dynamo, suitable for hiking.",shoes,74.87,C:\Projects\MultiModelSearch\src\..\data\images\0457.jpg
+458,white denim running shoes,white running shoes with stretch fit for everyday use.,shoes,99.99,C:\Projects\MultiModelSearch\src\..\data\images\0458.jpg
+459,Dynamo jeans,"Premium jeans by Dynamo, suitable for casual wear.",bottoms,384.29,C:\Projects\MultiModelSearch\src\..\data\images\0459.jpg
+460,white synthetic jeans,white jeans with stretch fit for everyday use.,bottoms,327.69,C:\Projects\MultiModelSearch\src\..\data\images\0460.jpg
+461,brown handbag - durable,Comfortable durable handbag that is great for casual wear.,bags,327.27,C:\Projects\MultiModelSearch\src\..\data\images\0461.jpg
+462,red denim leather jacket,red leather jacket with cushioning for everyday use.,outerwear,357.33,C:\Projects\MultiModelSearch\src\..\data\images\0462.jpg
+463,blue synthetic leather jacket,blue leather jacket with extra pockets for everyday use.,outerwear,344.95,C:\Projects\MultiModelSearch\src\..\data\images\0463.jpg
+464,Crescent leather jacket,"Premium leather jacket by Crescent, suitable for office wear.",outerwear,149.2,C:\Projects\MultiModelSearch\src\..\data\images\0464.jpg
+465,gray canvas leather jacket,gray leather jacket with cushioning for everyday use.,outerwear,88.57,C:\Projects\MultiModelSearch\src\..\data\images\0465.jpg
+466,Astra leather jacket,"Premium leather jacket by Astra, suitable for hiking.",outerwear,224.85,C:\Projects\MultiModelSearch\src\..\data\images\0466.jpg
+467,yellow dress - stylish,Comfortable stylish dress that is great for running.,dresses,352.14,C:\Projects\MultiModelSearch\src\..\data\images\0467.jpg
+468,Crescent t-shirt,"Premium t-shirt by Crescent, suitable for office wear.",tops,375.16,C:\Projects\MultiModelSearch\src\..\data\images\0468.jpg
+469,green leather sneakers,green sneakers with water resistance for everyday use.,misc,99.05,C:\Projects\MultiModelSearch\src\..\data\images\0469.jpg
+470,green dress - stylish,Comfortable stylish dress that is great for hiking.,dresses,78.88,C:\Projects\MultiModelSearch\src\..\data\images\0470.jpg
+471,yellow handbag - lightweight,Comfortable lightweight handbag that is great for hiking.,bags,244.28,C:\Projects\MultiModelSearch\src\..\data\images\0471.jpg
+472,Astra dress,"Premium dress by Astra, suitable for office wear.",dresses,220.15,C:\Projects\MultiModelSearch\src\..\data\images\0472.jpg
+473,green denim dress,green dress with cushioning for everyday use.,dresses,45.38,C:\Projects\MultiModelSearch\src\..\data\images\0473.jpg
+474,Dynamo backpack,"Premium backpack by Dynamo, suitable for office wear.",misc,168.57,C:\Projects\MultiModelSearch\src\..\data\images\0474.jpg
+475,gray leather t-shirt,gray t-shirt with cushioning for everyday use.,tops,347.91,C:\Projects\MultiModelSearch\src\..\data\images\0475.jpg
+476,Crescent running shoes,"Premium running shoes by Crescent, suitable for office wear.",shoes,350.36,C:\Projects\MultiModelSearch\src\..\data\images\0476.jpg
+477,white denim handbag,white handbag with stretch fit for everyday use.,bags,221.3,C:\Projects\MultiModelSearch\src\..\data\images\0477.jpg
+478,brown synthetic jeans,brown jeans with cushioning for everyday use.,bottoms,171.14,C:\Projects\MultiModelSearch\src\..\data\images\0478.jpg
+479,gray backpack - stylish,Comfortable stylish backpack that is great for running.,misc,329.55,C:\Projects\MultiModelSearch\src\..\data\images\0479.jpg
+480,red leather dress,red dress with stretch fit for everyday use.,dresses,120.59,C:\Projects\MultiModelSearch\src\..\data\images\0480.jpg
+481,Dynamo running shoes,"Premium running shoes by Dynamo, suitable for office wear.",shoes,257.6,C:\Projects\MultiModelSearch\src\..\data\images\0481.jpg
+482,Astra sneakers,"Premium sneakers by Astra, suitable for casual wear.",misc,304.36,C:\Projects\MultiModelSearch\src\..\data\images\0482.jpg
+483,red leather dress,red dress with cushioning for everyday use.,dresses,242.28,C:\Projects\MultiModelSearch\src\..\data\images\0483.jpg
+484,green leather jacket - durable,Comfortable durable leather jacket that is great for running.,outerwear,316.95,C:\Projects\MultiModelSearch\src\..\data\images\0484.jpg
+485,gray synthetic t-shirt,gray t-shirt with water resistance for everyday use.,tops,184.63,C:\Projects\MultiModelSearch\src\..\data\images\0485.jpg
+486,red jeans - durable,Comfortable durable jeans that is great for office wear.,bottoms,135.0,C:\Projects\MultiModelSearch\src\..\data\images\0486.jpg
+487,black denim dress,black dress with cushioning for everyday use.,dresses,79.23,C:\Projects\MultiModelSearch\src\..\data\images\0487.jpg
+488,Dynamo dress,"Premium dress by Dynamo, suitable for running.",dresses,18.11,C:\Projects\MultiModelSearch\src\..\data\images\0488.jpg
+489,Boreal leather jacket,"Premium leather jacket by Boreal, suitable for hiking.",outerwear,256.73,C:\Projects\MultiModelSearch\src\..\data\images\0489.jpg
+490,blue denim handbag,blue handbag with extra pockets for everyday use.,bags,119.46,C:\Projects\MultiModelSearch\src\..\data\images\0490.jpg
+491,blue leather jacket - breathable,Comfortable breathable leather jacket that is great for casual wear.,outerwear,17.89,C:\Projects\MultiModelSearch\src\..\data\images\0491.jpg
+492,white running shoes - durable,Comfortable durable running shoes that is great for casual wear.,shoes,50.25,C:\Projects\MultiModelSearch\src\..\data\images\0492.jpg
+493,black synthetic leather jacket,black leather jacket with water resistance for everyday use.,outerwear,81.85,C:\Projects\MultiModelSearch\src\..\data\images\0493.jpg
+494,Dynamo leather jacket,"Premium leather jacket by Dynamo, suitable for office wear.",outerwear,338.5,C:\Projects\MultiModelSearch\src\..\data\images\0494.jpg
+495,red canvas sneakers,red sneakers with stretch fit for everyday use.,misc,168.85,C:\Projects\MultiModelSearch\src\..\data\images\0495.jpg
+496,blue synthetic sneakers,blue sneakers with extra pockets for everyday use.,misc,348.59,C:\Projects\MultiModelSearch\src\..\data\images\0496.jpg
+497,Astra dress,"Premium dress by Astra, suitable for running.",dresses,384.37,C:\Projects\MultiModelSearch\src\..\data\images\0497.jpg
+498,Astra jeans,"Premium jeans by Astra, suitable for casual wear.",bottoms,385.93,C:\Projects\MultiModelSearch\src\..\data\images\0498.jpg
+499,Astra running shoes,"Premium running shoes by Astra, suitable for running.",shoes,299.39,C:\Projects\MultiModelSearch\src\..\data\images\0499.jpg
+500,green sneakers - breathable,Comfortable breathable sneakers that is great for hiking.,misc,138.07,C:\Projects\MultiModelSearch\src\..\data\images\0500.jpg
+501,Crescent jeans,"Premium jeans by Crescent, suitable for running.",bottoms,206.77,C:\Projects\MultiModelSearch\src\..\data\images\0501.jpg
+502,black synthetic jeans,black jeans with extra pockets for everyday use.,bottoms,307.97,C:\Projects\MultiModelSearch\src\..\data\images\0502.jpg
+503,green leather handbag,green handbag with extra pockets for everyday use.,bags,134.2,C:\Projects\MultiModelSearch\src\..\data\images\0503.jpg
+504,yellow synthetic running shoes,yellow running shoes with extra pockets for everyday use.,shoes,252.76,C:\Projects\MultiModelSearch\src\..\data\images\0504.jpg
+505,black leather leather jacket,black leather jacket with cushioning for everyday use.,outerwear,333.39,C:\Projects\MultiModelSearch\src\..\data\images\0505.jpg
+506,yellow denim running shoes,yellow running shoes with water resistance for everyday use.,shoes,220.5,C:\Projects\MultiModelSearch\src\..\data\images\0506.jpg
+507,black backpack - stylish,Comfortable stylish backpack that is great for casual wear.,misc,381.27,C:\Projects\MultiModelSearch\src\..\data\images\0507.jpg
+508,brown denim handbag,brown handbag with cushioning for everyday use.,bags,103.73,C:\Projects\MultiModelSearch\src\..\data\images\0508.jpg
+509,brown jeans - breathable,Comfortable breathable jeans that is great for office wear.,bottoms,205.38,C:\Projects\MultiModelSearch\src\..\data\images\0509.jpg
+510,green canvas handbag,green handbag with stretch fit for everyday use.,bags,270.89,C:\Projects\MultiModelSearch\src\..\data\images\0510.jpg
+511,green leather handbag,green handbag with cushioning for everyday use.,bags,46.22,C:\Projects\MultiModelSearch\src\..\data\images\0511.jpg
+512,white leather sneakers,white sneakers with extra pockets for everyday use.,misc,398.02,C:\Projects\MultiModelSearch\src\..\data\images\0512.jpg
+513,red denim handbag,red handbag with stretch fit for everyday use.,bags,88.45,C:\Projects\MultiModelSearch\src\..\data\images\0513.jpg
+514,Dynamo sneakers,"Premium sneakers by Dynamo, suitable for running.",misc,352.15,C:\Projects\MultiModelSearch\src\..\data\images\0514.jpg
+515,gray leather leather jacket,gray leather jacket with water resistance for everyday use.,outerwear,276.78,C:\Projects\MultiModelSearch\src\..\data\images\0515.jpg
+516,Astra leather jacket,"Premium leather jacket by Astra, suitable for hiking.",outerwear,36.51,C:\Projects\MultiModelSearch\src\..\data\images\0516.jpg
+517,Dynamo leather jacket,"Premium leather jacket by Dynamo, suitable for casual wear.",outerwear,46.27,C:\Projects\MultiModelSearch\src\..\data\images\0517.jpg
+518,brown denim running shoes,brown running shoes with stretch fit for everyday use.,shoes,121.18,C:\Projects\MultiModelSearch\src\..\data\images\0518.jpg
+519,white denim handbag,white handbag with stretch fit for everyday use.,bags,375.77,C:\Projects\MultiModelSearch\src\..\data\images\0519.jpg
+520,gray sneakers - breathable,Comfortable breathable sneakers that is great for hiking.,misc,389.83,C:\Projects\MultiModelSearch\src\..\data\images\0520.jpg
+521,blue handbag - durable,Comfortable durable handbag that is great for hiking.,bags,356.13,C:\Projects\MultiModelSearch\src\..\data\images\0521.jpg
+522,white dress - lightweight,Comfortable lightweight dress that is great for office wear.,dresses,104.84,C:\Projects\MultiModelSearch\src\..\data\images\0522.jpg
+523,brown sneakers - durable,Comfortable durable sneakers that is great for hiking.,misc,51.22,C:\Projects\MultiModelSearch\src\..\data\images\0523.jpg
+524,Crescent backpack,"Premium backpack by Crescent, suitable for hiking.",misc,114.86,C:\Projects\MultiModelSearch\src\..\data\images\0524.jpg
+525,Dynamo handbag,"Premium handbag by Dynamo, suitable for office wear.",bags,150.61,C:\Projects\MultiModelSearch\src\..\data\images\0525.jpg
+526,black t-shirt - durable,Comfortable durable t-shirt that is great for casual wear.,tops,114.07,C:\Projects\MultiModelSearch\src\..\data\images\0526.jpg
+527,green leather jacket - breathable,Comfortable breathable leather jacket that is great for office wear.,outerwear,35.39,C:\Projects\MultiModelSearch\src\..\data\images\0527.jpg
+528,white dress - durable,Comfortable durable dress that is great for hiking.,dresses,316.29,C:\Projects\MultiModelSearch\src\..\data\images\0528.jpg
+529,blue handbag - lightweight,Comfortable lightweight handbag that is great for office wear.,bags,243.98,C:\Projects\MultiModelSearch\src\..\data\images\0529.jpg
+530,Dynamo dress,"Premium dress by Dynamo, suitable for office wear.",dresses,164.84,C:\Projects\MultiModelSearch\src\..\data\images\0530.jpg
+531,Boreal backpack,"Premium backpack by Boreal, suitable for casual wear.",misc,314.51,C:\Projects\MultiModelSearch\src\..\data\images\0531.jpg
+532,black leather backpack,black backpack with extra pockets for everyday use.,misc,356.44,C:\Projects\MultiModelSearch\src\..\data\images\0532.jpg
+533,black canvas leather jacket,black leather jacket with stretch fit for everyday use.,outerwear,59.67,C:\Projects\MultiModelSearch\src\..\data\images\0533.jpg
+534,red leather running shoes,red running shoes with cushioning for everyday use.,shoes,221.63,C:\Projects\MultiModelSearch\src\..\data\images\0534.jpg
+535,yellow canvas backpack,yellow backpack with stretch fit for everyday use.,misc,182.39,C:\Projects\MultiModelSearch\src\..\data\images\0535.jpg
+536,Boreal running shoes,"Premium running shoes by Boreal, suitable for hiking.",shoes,107.66,C:\Projects\MultiModelSearch\src\..\data\images\0536.jpg
+537,Dynamo running shoes,"Premium running shoes by Dynamo, suitable for hiking.",shoes,233.72,C:\Projects\MultiModelSearch\src\..\data\images\0537.jpg
+538,Dynamo jeans,"Premium jeans by Dynamo, suitable for office wear.",bottoms,81.57,C:\Projects\MultiModelSearch\src\..\data\images\0538.jpg
+539,Dynamo sneakers,"Premium sneakers by Dynamo, suitable for hiking.",misc,217.92,C:\Projects\MultiModelSearch\src\..\data\images\0539.jpg
+540,gray running shoes - breathable,Comfortable breathable running shoes that is great for running.,shoes,147.96,C:\Projects\MultiModelSearch\src\..\data\images\0540.jpg
+541,yellow sneakers - stylish,Comfortable stylish sneakers that is great for casual wear.,misc,165.09,C:\Projects\MultiModelSearch\src\..\data\images\0541.jpg
+542,blue canvas running shoes,blue running shoes with extra pockets for everyday use.,shoes,252.22,C:\Projects\MultiModelSearch\src\..\data\images\0542.jpg
+543,Crescent running shoes,"Premium running shoes by Crescent, suitable for casual wear.",shoes,341.75,C:\Projects\MultiModelSearch\src\..\data\images\0543.jpg
+544,white dress - stylish,Comfortable stylish dress that is great for casual wear.,dresses,162.25,C:\Projects\MultiModelSearch\src\..\data\images\0544.jpg
+545,brown jeans - lightweight,Comfortable lightweight jeans that is great for running.,bottoms,49.21,C:\Projects\MultiModelSearch\src\..\data\images\0545.jpg
+546,black canvas handbag,black handbag with water resistance for everyday use.,bags,262.5,C:\Projects\MultiModelSearch\src\..\data\images\0546.jpg
+547,brown denim backpack,brown backpack with water resistance for everyday use.,misc,313.05,C:\Projects\MultiModelSearch\src\..\data\images\0547.jpg
+548,gray canvas running shoes,gray running shoes with extra pockets for everyday use.,shoes,276.44,C:\Projects\MultiModelSearch\src\..\data\images\0548.jpg
+549,red jeans - breathable,Comfortable breathable jeans that is great for hiking.,bottoms,28.92,C:\Projects\MultiModelSearch\src\..\data\images\0549.jpg
+550,yellow running shoes - breathable,Comfortable breathable running shoes that is great for hiking.,shoes,126.33,C:\Projects\MultiModelSearch\src\..\data\images\0550.jpg
+551,red leather jacket - lightweight,Comfortable lightweight leather jacket that is great for hiking.,outerwear,244.29,C:\Projects\MultiModelSearch\src\..\data\images\0551.jpg
+552,yellow sneakers - stylish,Comfortable stylish sneakers that is great for office wear.,misc,310.08,C:\Projects\MultiModelSearch\src\..\data\images\0552.jpg
+553,white leather dress,white dress with stretch fit for everyday use.,dresses,133.89,C:\Projects\MultiModelSearch\src\..\data\images\0553.jpg
+554,Boreal dress,"Premium dress by Boreal, suitable for running.",dresses,376.83,C:\Projects\MultiModelSearch\src\..\data\images\0554.jpg
+555,black jeans - lightweight,Comfortable lightweight jeans that is great for hiking.,bottoms,135.87,C:\Projects\MultiModelSearch\src\..\data\images\0555.jpg
+556,black sneakers - stylish,Comfortable stylish sneakers that is great for casual wear.,misc,28.36,C:\Projects\MultiModelSearch\src\..\data\images\0556.jpg
+557,white running shoes - stylish,Comfortable stylish running shoes that is great for running.,shoes,394.72,C:\Projects\MultiModelSearch\src\..\data\images\0557.jpg
+558,green canvas handbag,green handbag with cushioning for everyday use.,bags,291.73,C:\Projects\MultiModelSearch\src\..\data\images\0558.jpg
+559,green leather dress,green dress with stretch fit for everyday use.,dresses,190.38,C:\Projects\MultiModelSearch\src\..\data\images\0559.jpg
+560,yellow leather t-shirt,yellow t-shirt with extra pockets for everyday use.,tops,167.85,C:\Projects\MultiModelSearch\src\..\data\images\0560.jpg
+561,Boreal jeans,"Premium jeans by Boreal, suitable for casual wear.",bottoms,331.57,C:\Projects\MultiModelSearch\src\..\data\images\0561.jpg
+562,Boreal jeans,"Premium jeans by Boreal, suitable for casual wear.",bottoms,193.02,C:\Projects\MultiModelSearch\src\..\data\images\0562.jpg
+563,yellow canvas t-shirt,yellow t-shirt with cushioning for everyday use.,tops,173.15,C:\Projects\MultiModelSearch\src\..\data\images\0563.jpg
+564,black denim backpack,black backpack with stretch fit for everyday use.,misc,142.42,C:\Projects\MultiModelSearch\src\..\data\images\0564.jpg
+565,red synthetic leather jacket,red leather jacket with stretch fit for everyday use.,outerwear,379.87,C:\Projects\MultiModelSearch\src\..\data\images\0565.jpg
+566,Boreal jeans,"Premium jeans by Boreal, suitable for hiking.",bottoms,138.57,C:\Projects\MultiModelSearch\src\..\data\images\0566.jpg
+567,white denim backpack,white backpack with cushioning for everyday use.,misc,49.64,C:\Projects\MultiModelSearch\src\..\data\images\0567.jpg
+568,Dynamo handbag,"Premium handbag by Dynamo, suitable for hiking.",bags,112.74,C:\Projects\MultiModelSearch\src\..\data\images\0568.jpg
+569,Boreal backpack,"Premium backpack by Boreal, suitable for running.",misc,209.07,C:\Projects\MultiModelSearch\src\..\data\images\0569.jpg
+570,white running shoes - breathable,Comfortable breathable running shoes that is great for casual wear.,shoes,350.9,C:\Projects\MultiModelSearch\src\..\data\images\0570.jpg
+571,brown jeans - breathable,Comfortable breathable jeans that is great for hiking.,bottoms,313.9,C:\Projects\MultiModelSearch\src\..\data\images\0571.jpg
+572,gray denim running shoes,gray running shoes with cushioning for everyday use.,shoes,190.0,C:\Projects\MultiModelSearch\src\..\data\images\0572.jpg
+573,Boreal leather jacket,"Premium leather jacket by Boreal, suitable for hiking.",outerwear,214.6,C:\Projects\MultiModelSearch\src\..\data\images\0573.jpg
+574,white jeans - breathable,Comfortable breathable jeans that is great for running.,bottoms,283.63,C:\Projects\MultiModelSearch\src\..\data\images\0574.jpg
+575,Crescent jeans,"Premium jeans by Crescent, suitable for hiking.",bottoms,176.46,C:\Projects\MultiModelSearch\src\..\data\images\0575.jpg
+576,red leather jacket - lightweight,Comfortable lightweight leather jacket that is great for casual wear.,outerwear,18.16,C:\Projects\MultiModelSearch\src\..\data\images\0576.jpg
+577,Crescent jeans,"Premium jeans by Crescent, suitable for office wear.",bottoms,83.48,C:\Projects\MultiModelSearch\src\..\data\images\0577.jpg
+578,Astra running shoes,"Premium running shoes by Astra, suitable for office wear.",shoes,176.22,C:\Projects\MultiModelSearch\src\..\data\images\0578.jpg
+579,black t-shirt - durable,Comfortable durable t-shirt that is great for casual wear.,tops,202.48,C:\Projects\MultiModelSearch\src\..\data\images\0579.jpg
+580,yellow leather jacket - stylish,Comfortable stylish leather jacket that is great for office wear.,outerwear,124.67,C:\Projects\MultiModelSearch\src\..\data\images\0580.jpg
+581,black denim backpack,black backpack with extra pockets for everyday use.,misc,151.11,C:\Projects\MultiModelSearch\src\..\data\images\0581.jpg
+582,white jeans - breathable,Comfortable breathable jeans that is great for hiking.,bottoms,236.47,C:\Projects\MultiModelSearch\src\..\data\images\0582.jpg
+583,Crescent handbag,"Premium handbag by Crescent, suitable for running.",bags,218.13,C:\Projects\MultiModelSearch\src\..\data\images\0583.jpg
+584,red running shoes - lightweight,Comfortable lightweight running shoes that is great for running.,shoes,319.24,C:\Projects\MultiModelSearch\src\..\data\images\0584.jpg
+585,yellow leather jacket - durable,Comfortable durable leather jacket that is great for hiking.,outerwear,256.1,C:\Projects\MultiModelSearch\src\..\data\images\0585.jpg
+586,gray synthetic dress,gray dress with stretch fit for everyday use.,dresses,168.59,C:\Projects\MultiModelSearch\src\..\data\images\0586.jpg
+587,Astra jeans,"Premium jeans by Astra, suitable for casual wear.",bottoms,24.03,C:\Projects\MultiModelSearch\src\..\data\images\0587.jpg
+588,gray dress - breathable,Comfortable breathable dress that is great for running.,dresses,217.19,C:\Projects\MultiModelSearch\src\..\data\images\0588.jpg
+589,Crescent sneakers,"Premium sneakers by Crescent, suitable for office wear.",misc,359.05,C:\Projects\MultiModelSearch\src\..\data\images\0589.jpg
+590,green synthetic leather jacket,green leather jacket with stretch fit for everyday use.,outerwear,248.61,C:\Projects\MultiModelSearch\src\..\data\images\0590.jpg
+591,black canvas running shoes,black running shoes with extra pockets for everyday use.,shoes,279.05,C:\Projects\MultiModelSearch\src\..\data\images\0591.jpg
+592,white canvas backpack,white backpack with cushioning for everyday use.,misc,330.48,C:\Projects\MultiModelSearch\src\..\data\images\0592.jpg
+593,Dynamo dress,"Premium dress by Dynamo, suitable for hiking.",dresses,89.48,C:\Projects\MultiModelSearch\src\..\data\images\0593.jpg
+594,Astra running shoes,"Premium running shoes by Astra, suitable for running.",shoes,299.94,C:\Projects\MultiModelSearch\src\..\data\images\0594.jpg
+595,blue leather leather jacket,blue leather jacket with water resistance for everyday use.,outerwear,238.71,C:\Projects\MultiModelSearch\src\..\data\images\0595.jpg
+596,Boreal sneakers,"Premium sneakers by Boreal, suitable for hiking.",misc,349.55,C:\Projects\MultiModelSearch\src\..\data\images\0596.jpg
+597,gray running shoes - lightweight,Comfortable lightweight running shoes that is great for casual wear.,shoes,173.03,C:\Projects\MultiModelSearch\src\..\data\images\0597.jpg
+598,red jeans - durable,Comfortable durable jeans that is great for office wear.,bottoms,395.55,C:\Projects\MultiModelSearch\src\..\data\images\0598.jpg
+599,Crescent backpack,"Premium backpack by Crescent, suitable for running.",misc,290.96,C:\Projects\MultiModelSearch\src\..\data\images\0599.jpg
+600,gray canvas jeans,gray jeans with cushioning for everyday use.,bottoms,149.92,C:\Projects\MultiModelSearch\src\..\data\images\0600.jpg
